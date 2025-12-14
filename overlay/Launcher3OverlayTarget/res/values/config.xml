@@ -7,6 +7,8 @@
 
     <bool name="config_enableAppLaunchBlur">false</bool>
 
+    <integer name="max_depth_blur_radius">11</integer>
+
     <dimen name="max_depth_blur_radius_enhanced">15dp</dimen>
 
 </resources>
