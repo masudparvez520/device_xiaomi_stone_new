@@ -76,8 +76,6 @@ ro.incremental.enable=true
 # Misc
 dev.pm.dyn_samplingrate=1
 ro.charger.enable_suspend=1
-persist.debug.wfd.enable=1
-persist.sys.wfd.virtual=0
 qemu.hw.mainkeys=0
 
 # Memory Management
