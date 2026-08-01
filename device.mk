@@ -183,6 +183,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm@1.3.vendor
 
+# Dex2oat optimization
+USE_DEX2OAT_DEBUG := false
+WITH_DEXPREOPT_DEBUG_INFO := false
+
 # Dolby
 $(call inherit-product, hardware/dolby/dolby.mk)
 TARGET_INCLUDES_OEM_App := true
