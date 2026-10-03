@@ -181,6 +181,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm@1.3.vendor
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+PRODUCT_PACKAGES += \
+    DolbyAtmos
+
 # Fastbootd
 PRODUCT_PACKAGES += \
     fastbootd
