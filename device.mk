@@ -183,8 +183,7 @@ PRODUCT_PACKAGES += \
 
 # Dolby
 $(call inherit-product, hardware/dolby/dolby.mk)
-PRODUCT_PACKAGES += \
-    DolbyAtmos
+TARGET_INCLUDES_OEM_App := true
 
 # Fastbootd
 PRODUCT_PACKAGES += \
