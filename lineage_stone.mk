@@ -11,8 +11,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device.
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
-# Inherit some common Lineage stuff.
+# Inherit some common Evolution X stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
+# Evolution X flags
+EVO_BUILD_TYPE := Unofficial
+WITH_GMS := true
+TARGET_INCLUDE_BCR := true
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2400
