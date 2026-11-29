@@ -1,0 +1,26 @@
+[
+  {
+    "repository": "mayuresh2543/vendor_xiaomi_stone",
+    "target_path": "vendor/xiaomi/stone",
+    "remote": "github-non-los",
+    "branch": "17"
+  },
+  {
+    "repository": "mayuresh2543/kernel_xiaomi_stone",
+    "target_path": "kernel/xiaomi/stone",
+    "remote": "github-non-los",
+    "branch": "17"
+  },
+  {
+    "repository": "hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "remote": "evo-devices",
+    "branch": "cnb-no-dolby"
+  },
+  {
+    "repository": "mayuresh-sources/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "remote": "github-non-los",
+    "branch": "sony-A17"
+  }
+]
