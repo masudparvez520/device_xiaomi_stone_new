@@ -1,3 +1,6 @@
+# Blurs
+ro.custom.blur.enable=true
+
 # DPM
 persist.vendor.dpm.feature=11
 

@@ -18,6 +18,7 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 EVO_BUILD_TYPE := Unofficial
 WITH_GMS := true
 TARGET_INCLUDE_BCR := true
+TARGET_ENABLE_BLUR := true
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2400
