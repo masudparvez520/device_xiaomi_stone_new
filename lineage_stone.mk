@@ -19,6 +19,11 @@ EVO_BUILD_TYPE := Unofficial
 WITH_GMS := true
 TARGET_INCLUDE_BCR := true
 TARGET_ENABLE_BLUR := true
+PERF_ANIM_OVERRIDE := true
+SURFACE_FLINGER_BOOST := true
+
+# SurfaceFlinger Refresh Rates
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2400

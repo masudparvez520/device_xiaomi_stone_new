@@ -74,6 +74,10 @@ debug.graphics.game_default_frame_rate.disabled=true
 debug.sf.enable_hwc_vds=1
 ro.opengles.version=196610
 
+# LMKD
+ro.lmk.kill_heaviest_task=true
+ro.lmk.kill_timeout_ms=100
+
 # Media (MM) Modules
 media.aac_51_output_enabled=true
 media.stagefright.enable-aac=true

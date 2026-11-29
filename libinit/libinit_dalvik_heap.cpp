@@ -15,19 +15,28 @@
 #define HEAPMAXFREE_PROP "dalvik.vm.heapmaxfree"
 #define HEAPTARGETUTILIZATION_PROP "dalvik.vm.heaptargetutilization"
 
-#define GB(b) (b * 1024ull * 1024 * 1024)
+#define GB(b) ((b) * 1024ull * 1024 * 1024)
+
+static const dalvik_heap_info_t dalvik_heap_info_8192 = {
+    .heapstartsize = "16m",
+    .heapgrowthlimit = "384m",
+    .heapsize = "512m",
+    .heapminfree = "8m",
+    .heapmaxfree = "64m",
+    .heaptargetutilization = "0.5",
+};
 
 static const dalvik_heap_info_t dalvik_heap_info_6144 = {
-    .heapstartsize = "8m",
+    .heapstartsize = "16m",
     .heapgrowthlimit = "256m",
     .heapsize = "512m",
     .heapminfree = "8m",
-    .heapmaxfree = "16m",
-    .heaptargetutilization = "0.6",
+    .heapmaxfree = "32m",
+    .heaptargetutilization = "0.5",
 };
 
 static const dalvik_heap_info_t dalvik_heap_info_4096 = {
-    .heapstartsize = "8m",
+    .heapstartsize = "12m",
     .heapgrowthlimit = "256m",
     .heapsize = "512m",
     .heapminfree = "8m",
@@ -41,7 +50,9 @@ void set_dalvik_heap() {
 
     sysinfo(&sys);
 
-    if (sys.totalram > GB(5))
+    if (sys.totalram > GB(6))
+        dhi = &dalvik_heap_info_8192;
+    else if (sys.totalram > GB(4))
         dhi = &dalvik_heap_info_6144;
     else
         dhi = &dalvik_heap_info_4096;

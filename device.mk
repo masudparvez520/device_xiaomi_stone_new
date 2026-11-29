@@ -140,6 +140,8 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.3.vendor
 
 # Dex2oat optimization
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    XiaomiParts
 USE_DEX2OAT_DEBUG := false
 WITH_DEXPREOPT_DEBUG_INFO := false
 
