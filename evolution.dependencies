@@ -12,10 +12,10 @@
     "branch": "17"
   },
   {
-    "repository": "hardware_xiaomi",
+    "repository": "LineageOS/android_hardware_xiaomi",
     "target_path": "hardware/xiaomi",
-    "remote": "evo-devices",
-    "branch": "cnb-no-dolby"
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
   },
   {
     "repository": "mayuresh-sources/hardware_dolby",
