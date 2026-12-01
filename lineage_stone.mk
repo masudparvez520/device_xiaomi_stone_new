@@ -16,6 +16,7 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Evolution X flags
 EVO_BUILD_TYPE := Unofficial
+EVO_MAINTAINER := Masud Parvez
 WITH_GMS := true
 TARGET_INCLUDE_BCR := true
 TARGET_ENABLE_BLUR := true
