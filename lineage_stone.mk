@@ -20,6 +20,7 @@ EVO_MAINTAINER := Masud Parvez
 WITH_GMS := false
 TARGET_INCLUDE_BCR := true
 TARGET_ENABLE_BLUR := true
+PRODUCT_VENDOR_PROPERTIES += debug.renderengine.blur_algorithm=kawase_darkmoon
 PERF_ANIM_OVERRIDE := true
 SURFACE_FLINGER_BOOST := true
 
