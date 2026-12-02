@@ -46,11 +46,11 @@ public final class ResolutionUtils {
     protected static final int STATE_540P = 2;
     protected static final int STATE_720P = 3;
 
-    protected static boolean isAppInList = false;
+    protected static volatile boolean isAppInList = false;
 
     // State tracking to prevent aggressive resets
-    private int mCurrentState = STATE_DEFAULT;
-    private int mSavedUserDensity = -1;
+    private static int mCurrentState = STATE_DEFAULT;
+    private static int mSavedUserDensity = -1;
 
     private static class ResolutionConfig {
         int width;
@@ -211,17 +211,18 @@ public final class ResolutionUtils {
         int newState = globalState;
 
         // Start from the system baseline; override if app is listed
-        isAppInList = false;
+        boolean inList = false;
         if (modes[0].contains(packageName + ",")) {
-            newState = STATE_540P;
-            isAppInList = true;
-        } else if (modes[1].contains(packageName + ",")) {
             newState = STATE_480P;
-            isAppInList = true;
+            inList = true;
+        } else if (modes[1].contains(packageName + ",")) {
+            newState = STATE_540P;
+            inList = true;
         } else if (modes[2].contains(packageName + ",")) {
             newState = STATE_720P;
-            isAppInList = true;
+            inList = true;
         }
+        isAppInList = inList;
 
         ResolutionConfig cfg = RESOLUTION_CONFIGS[newState];
         applyResolution(cfg, newState);
@@ -230,36 +231,38 @@ public final class ResolutionUtils {
     // ----- Low-level application -----
 
     private void applyResolution(ResolutionConfig cfg, int newState) {
-        if (newState == mCurrentState) {
-            return; // No change, do nothing
-        }
-
-        try {
-            IWindowManager wm = WindowManagerGlobal.getWindowManagerService();
-            if (newState != STATE_DEFAULT) {
-                // Entering a custom resolution state
-                if (mCurrentState == STATE_DEFAULT) {
-                    // Save the user's current density before changing it
-                    // NOTE: getBaseDisplayDensity returns the density stored in persistent settings
-                    mSavedUserDensity = wm.getBaseDisplayDensity(Display.DEFAULT_DISPLAY);
-                }
-                wm.setForcedDisplaySize(Display.DEFAULT_DISPLAY, cfg.width, cfg.height);
-                wm.setForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, cfg.density, UserHandle.USER_CURRENT);
-            } else {
-                // Returning to the default state
-                wm.clearForcedDisplaySize(Display.DEFAULT_DISPLAY);
-                if (mSavedUserDensity != -1) {
-                    // Restore the saved user density
-                    wm.setForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, mSavedUserDensity, UserHandle.USER_CURRENT);
-                    mSavedUserDensity = -1; // Clear the saved value
-                } else {
-                    // Fallback if no density was saved
-                    wm.clearForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, UserHandle.USER_CURRENT);
-                }
+        synchronized (ResolutionUtils.class) {
+            if (newState == mCurrentState) {
+                return; // No change, do nothing
             }
-            mCurrentState = newState;
-        } catch (RemoteException e) {
-            // Swallow to avoid crashes
+
+            try {
+                IWindowManager wm = WindowManagerGlobal.getWindowManagerService();
+                if (newState != STATE_DEFAULT) {
+                    // Entering a custom resolution state
+                    if (mCurrentState == STATE_DEFAULT) {
+                        // Save the user's current density before changing it
+                        // NOTE: getBaseDisplayDensity returns the density stored in persistent settings
+                        mSavedUserDensity = wm.getBaseDisplayDensity(Display.DEFAULT_DISPLAY);
+                    }
+                    wm.setForcedDisplaySize(Display.DEFAULT_DISPLAY, cfg.width, cfg.height);
+                    wm.setForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, cfg.density, UserHandle.USER_CURRENT);
+                } else {
+                    // Returning to the default state
+                    wm.clearForcedDisplaySize(Display.DEFAULT_DISPLAY);
+                    if (mSavedUserDensity != -1) {
+                        // Restore the saved user density
+                        wm.setForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, mSavedUserDensity, UserHandle.USER_CURRENT);
+                        mSavedUserDensity = -1; // Clear the saved value
+                    } else {
+                        // Fallback if no density was saved
+                        wm.clearForcedDisplayDensityForUser(Display.DEFAULT_DISPLAY, UserHandle.USER_CURRENT);
+                    }
+                }
+                mCurrentState = newState;
+            } catch (RemoteException e) {
+                // Swallow to avoid crashes
+            }
         }
     }
 
