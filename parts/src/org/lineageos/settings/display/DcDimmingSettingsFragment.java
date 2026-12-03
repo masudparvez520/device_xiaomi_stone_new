@@ -68,8 +68,9 @@ public class DcDimmingSettingsFragment extends PreferenceFragment implements
             FileUtils.writeLine(DC_DIMMING_NODE, enabled ? "1" : "0");
             if (enabled) {
                 disableHBM();
+            } else {
+                hbmFile.setWritable(true);
             }
-            updateHBMPreference(!enabled);
         }
         return true;
     }
@@ -86,17 +87,11 @@ public class DcDimmingSettingsFragment extends PreferenceFragment implements
     private void updateHBMUI(boolean enabled) {
         Intent intent = new Intent("org.lineageos.settings.hbm.UPDATE_TILE");
         intent.putExtra("enabled", enabled);
-        getActivity().sendBroadcast(intent);
+        if (getActivity() != null) {
+            getActivity().sendBroadcast(intent);
+        }
         // Update HBM preference UI
         SharedPreferences sharedPrefs = PreferenceManager.getDefaultSharedPreferences(getContext());
         sharedPrefs.edit().putBoolean(HBM_KEY, enabled).apply();
-        updateHBMPreference(enabled);
-    }
-
-    private void updateHBMPreference(boolean enabled) {
-        // Update HBM preference UI
-        if (mDcDimmingPreference != null) {
-            mDcDimmingPreference.setChecked(enabled);
-        }
     }
 }

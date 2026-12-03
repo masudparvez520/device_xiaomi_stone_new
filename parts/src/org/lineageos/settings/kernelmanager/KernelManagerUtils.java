@@ -95,10 +95,22 @@ public class KernelManagerUtils {
 
     public void setFrequencyRange(int cluster, String minFreq, String maxFreq) {
         try {
-            // Set min frequency first
-            writeFile(CPU_BASE_PATH + cluster + SCALING_MIN_FREQ, minFreq);
-            // Then set max frequency
-            writeFile(CPU_BASE_PATH + cluster + SCALING_MAX_FREQ, maxFreq);
+            boolean writeMaxFirst = false;
+            try {
+                int currentMax = Integer.parseInt(getCurrentMaxFrequency(cluster).trim());
+                int newMin = Integer.parseInt(minFreq.trim());
+                int newMax = Integer.parseInt(maxFreq.trim());
+                writeMaxFirst = newMin > currentMax && newMax >= newMin;
+            } catch (NumberFormatException | NullPointerException ignored) {
+                // Fall back to min-then-max order if current/target values cannot be parsed
+            }
+            if (writeMaxFirst) {
+                writeFile(CPU_BASE_PATH + cluster + SCALING_MAX_FREQ, maxFreq);
+                writeFile(CPU_BASE_PATH + cluster + SCALING_MIN_FREQ, minFreq);
+            } else {
+                writeFile(CPU_BASE_PATH + cluster + SCALING_MIN_FREQ, minFreq);
+                writeFile(CPU_BASE_PATH + cluster + SCALING_MAX_FREQ, maxFreq);
+            }
         } catch (Exception e) {
             // Ignore errors
         }
