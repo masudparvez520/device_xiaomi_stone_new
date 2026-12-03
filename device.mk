@@ -287,6 +287,7 @@ PRODUCT_PACKAGES += \
     NfcOverlayStone \
     SettingsOverlayStone \
     SettingsProviderOverlayStone \
+    SimpleDeviceConfigOverlayStone \
     SystemUIOverlayStone \
     TelephonyOverlayStone \
     UpdaterOverlayStone \
