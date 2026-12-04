@@ -14,3 +14,6 @@ av.offload.enable=true
 
 # eBPF
 ro.bpf.kver_override=5.10.239
+
+# Lunaris maintainer
+ro.lunaris.maintainer=Masud Parvez

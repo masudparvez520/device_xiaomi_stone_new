@@ -289,7 +289,9 @@ PRODUCT_PACKAGES += \
     LauncherOverlayStone \
     NcmTetheringOverlay \
     NfcOverlayStone \
+    SettingsOverlayMoonstone \
     SettingsOverlayStone \
+    SettingsOverlaySunstone \
     SettingsProviderOverlayStone \
     SystemUIOverlayStone \
     TelephonyOverlayStone \
