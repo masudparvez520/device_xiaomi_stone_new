@@ -521,7 +521,6 @@ vendor/bin/ppd
 vendor/bin/qdcmss
 vendor/etc/init/qdcmss.rc
 vendor/etc/SVIConfig.xml
-vendor/etc/snapdragon_color_libs_config.xml
 vendor/lib64/libqdcm-mode-parser.so
 vendor/lib64/libsnapdragoncolor-qdcm.so
 vendor/lib64/vendor.display.color@1.0.so
