@@ -33,14 +33,45 @@
 
 
 function configure_zram_parameters() {
-    # The defaults of this phone: 4GB of lz4 and a swappiness of 100. KamiOS (Settings > KamiOS Extensions > Memory) changes
-    # them at the next boot, by itself, with kami-zram.
-    local zRamSizeMB=4096
+    local zramSizeGB=$(getprop persist.sys.zram.size)
+    local zramComp=$(getprop persist.sys.zram.comp_algorithm)
+    local swappiness=$(getprop persist.sys.vm.swappiness)
 
-    echo 100 > /proc/sys/vm/swappiness
+    # Set swappiness
+    echo ${swappiness:-100} > /proc/sys/vm/swappiness
+
+    case "$zramSizeGB" in
+        0)
+            zRamSizeMB=0
+            echo "ZRAM disabled by user choice."
+            return
+            ;;
+        2)
+            zRamSizeMB=2048
+            ;;
+        4)
+            zRamSizeMB=4096
+            ;;
+        8)
+            zRamSizeMB=8192
+            ;;
+        *)
+            # Default: 4GB on every variant
+            zRamSizeMB=4096
+            ;;
+    esac
 
     if [ -f /sys/block/zram0/disksize ]; then
-        echo "lz4" > /sys/block/zram0/comp_algorithm
+        # Set compression algorithm
+        if [ -n "$zramComp" ] && grep -q "$zramComp" /sys/block/zram0/comp_algorithm; then
+            echo "$zramComp" > /sys/block/zram0/comp_algorithm
+        else
+            echo "lz4" > /sys/block/zram0/comp_algorithm
+        fi
+
+        if [ -f /sys/block/zram0/use_dedup ]; then
+            echo 1 > /sys/block/zram0/use_dedup
+        fi
         echo "${zRamSizeMB}M" > /sys/block/zram0/disksize
         mkswap /dev/block/zram0
         swapon /dev/block/zram0 -p 32758
