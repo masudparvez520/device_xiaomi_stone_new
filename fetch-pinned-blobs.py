@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-"""Put the pinned blobs of proprietary-files.txt into vendor/xiaomi/bloodstone.
+"""Put the pinned blobs of proprietary-files.txt into vendor/xiaomi/stone.
 
 The Adreno, display and peripheral manager blobs come from Motorola's SM6375
 devices, not from Xiaomi firmware, so no single dump has every file of the
@@ -23,7 +23,7 @@ COMMIT = '3d98b42b35373dd1dd750a5b705d7f1a25e3b881'
 
 HERE = os.path.dirname(os.path.realpath(__file__))
 VENDOR = os.path.normpath(
-    os.path.join(HERE, '../../../vendor/xiaomi/bloodstone/proprietary')
+    os.path.join(HERE, '../../../vendor/xiaomi/stone/proprietary')
 )
 
 

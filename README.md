@@ -1,6 +1,6 @@
 # LineageOS 24 device tree for the POCO X5 5G / Redmi Note 12 5G
 
-Codenames: moonstone, sunstone, stone (one build for all, called bloodstone).
+Codenames: moonstone, sunstone, stone (one build for all, called stone).
 Runs on a 7.4 kernel based on android-mainline.
 
 | | |
@@ -14,9 +14,9 @@ Runs on a 7.4 kernel based on android-mainline.
 
 | Repository | Path |
 |---|---|
-| bye_bloodstone_tree | `device/xiaomi/bloodstone` |
-| bye_bloodstone_kernel | `kernel/xiaomi/bloodstone-7.4` |
-| bye_bloodstone_vendor | `vendor/xiaomi/bloodstone` |
+| bye_bloodstone_tree | `device/xiaomi/stone` |
+| bye_bloodstone_kernel | `kernel/xiaomi/stone-7.4` |
+| bye_bloodstone_vendor | `vendor/xiaomi/stone` |
 | bye_hardware_qcom_sm6375_74 | `hardware/qcom-caf/sm6375` |
 | LineageOS/android_hardware_xiaomi | `hardware/xiaomi` |
 
@@ -34,14 +34,14 @@ git am ../../hardware/qcom-caf/sm6375/patches/av/*.patch
 The ROM uses a prebuilt kernel, so build that first:
 
 ```
-kernel/xiaomi/bloodstone-7.4/scripts/moonstone/build-prebuilt.sh
+kernel/xiaomi/stone-7.4/scripts/moonstone/build-prebuilt.sh
 ```
 
-It ends up in `device/xiaomi/bloodstone-kernel/7.4`. Then build as usual:
+It ends up in `device/xiaomi/stone-kernel/7.4`. Then build as usual:
 
 ```
 source build/envsetup.sh
-lunch lineage_bloodstone-cp2a-userdebug
+lunch lineage_stone-cp2a-userdebug
 m bacon
 ```
 

@@ -19,7 +19,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/xiaomi/bloodstone',
+    'device/xiaomi/stone',
     'hardware/qcom-caf/sm6375',
     'hardware/qcom-caf/wlan',
     'hardware/xiaomi',
@@ -104,7 +104,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'bloodstone',
+    'stone',
     'xiaomi',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,

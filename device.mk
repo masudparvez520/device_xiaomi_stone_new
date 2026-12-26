@@ -243,7 +243,7 @@ PRODUCT_PACKAGES += \
     IPACM_cfg.xml
 
 # Init
-$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_xiaomi_bloodstone)
+$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_xiaomi_stone)
 
 # Input
 PRODUCT_PACKAGES += \
@@ -424,7 +424,7 @@ PRODUCT_PACKAGES += \
 
 # Recovery
 PRODUCT_PACKAGES += \
-    init_xiaomi_bloodstone.recovery
+    init_xiaomi_stone.recovery
 
 # RIL
 PRODUCT_PACKAGES += \
@@ -575,7 +575,7 @@ PRODUCT_PACKAGES += \
     firmware_WCNSS_qcom_cfg.ini_adrastea_symlink
 
 # Inherit from proprietary targets
-$(call inherit-product, vendor/xiaomi/bloodstone/bloodstone-vendor.mk)
+$(call inherit-product, vendor/xiaomi/stone/stone-vendor.mk)
 
 # Display
 PRODUCT_PACKAGES += \
