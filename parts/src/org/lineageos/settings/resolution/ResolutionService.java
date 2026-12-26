@@ -105,11 +105,6 @@ public class ResolutionService extends Service {
                 }
 
                 String foregroundApp = info.topActivity.getPackageName();
-                int state = mResolutionUtils.getStateForPackage(foregroundApp);
-
-                if (!mResolutionUtils.isAppInList) {
-                    mResolutionUtils.restoreDefaultResolution();
-                }
 
                 if (!foregroundApp.equals(mPreviousApp)) {
                     mResolutionUtils.setResolution(foregroundApp);

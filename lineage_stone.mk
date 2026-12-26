@@ -34,7 +34,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=sunstone
 
 WITH_GMS:= false
-WITH_BCR:= true
 TARGET_DISABLE_MATLOG:= true
 TARGET_SUPPORTS_QUICK_TAP:= false
 TARGET_ENABLE_BLUR:= true

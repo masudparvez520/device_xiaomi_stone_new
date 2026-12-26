@@ -19,6 +19,7 @@ package org.lineageos.settings.dirac;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Handler;
+import android.os.Looper;
 import android.os.UserHandle;
 import android.os.SystemClock;
 import android.view.KeyEvent;
@@ -33,11 +34,11 @@ public class DiracUtils {
     private static DiracUtils mInstance;
     private DiracSound mDiracSound;
     private MediaSessionManager mMediaSessionManager;
-    private Handler mHandler = new Handler();
+    private Handler mHandler = new Handler(Looper.getMainLooper());
     private Context mContext;
 
     public DiracUtils(Context context) {
-        mContext = context;
+        mContext = context.getApplicationContext();
         mMediaSessionManager = (MediaSessionManager) mContext.getSystemService(Context.MEDIA_SESSION_SERVICE);
         mDiracSound = new DiracSound(0, 0);
     }
@@ -51,6 +52,7 @@ public class DiracUtils {
     }
 
     public void release() {
+        mHandler.removeCallbacksAndMessages(null);
         if (mDiracSound != null) {
             mDiracSound.release();
             mDiracSound = null;

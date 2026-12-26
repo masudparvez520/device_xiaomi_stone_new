@@ -57,9 +57,15 @@ public class HBMModeSwitch implements OnPreferenceChangeListener {
     	if (dcDimmingEnabled) {
             return false;
         }
-        FileUtils.writeLine(getHBM(), enabled ? "1" : "0");
+        String hbm = getHBM();
+        if (hbm != null) {
+            FileUtils.writeLine(hbm, enabled ? "1" : "0");
+        }
         if (enabled) {
-            FileUtils.writeLine(getBACKLIGHT(), "2047");
+            String backlight = getBACKLIGHT();
+            if (backlight != null) {
+                FileUtils.writeLine(backlight, "2047");
+            }
             Settings.System.putInt(mContext.getContentResolver(), Settings.System.SCREEN_BRIGHTNESS, 255);
         }
         return true;

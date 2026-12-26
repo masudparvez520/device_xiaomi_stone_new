@@ -16,4 +16,4 @@ av.offload.enable=true
 ro.bpf.kver_override=5.10.239
 
 # Lunaris maintainer
-ro.lunaris.maintainer=Masud Parvez
+ro.lunaris.maintainer=@Parvez52
