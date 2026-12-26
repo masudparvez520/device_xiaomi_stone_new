@@ -95,7 +95,7 @@ BOARD_KERNEL_CMDLINE := \
 
 TARGET_KERNEL_VERSION := 7.4
 # Built with $(TARGET_KERNEL_SOURCE)/scripts/moonstone/build-prebuilt.sh
-KERNEL_PREBUILT_PATH := device/xiaomi/stone-kernel/7.4
+KERNEL_PREBUILT_PATH := device/xiaomi/stone-kernel
 TARGET_KERNEL_SOURCE := kernel/xiaomi/stone-7.4
 TARGET_KERNEL_CONFIG := gki_defconfig moonstone.config moonstone-android.config
 TARGET_KERNEL_LIBCLANG_PATH = $(BUILD_TOP)/prebuilts/clang/host/linux-x86/clang-r584948b/lib
