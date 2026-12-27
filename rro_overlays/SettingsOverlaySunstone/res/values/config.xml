@@ -4,4 +4,5 @@
     <string name="lunaris_processor_code_message" translatable="false">Snapdragon 4 Gen 1</string>
     <string name="lunaris_battery_type_message" translatable="false">5000 mAh</string>
     <string name="lunaris_screen_message" translatable="false">6.67\" AMOLED 120Hz</string>
+    <string name="lunaris_maintainer_message" translatable="false">@Parvez52</string>
 </resources>
