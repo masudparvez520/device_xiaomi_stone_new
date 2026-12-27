@@ -8,6 +8,7 @@
             "Values": [
                 "9999999",
                 "1708800",
+                "1516800",
                 "576000",
                 "300000"
             ],
@@ -40,6 +41,7 @@
                 "9999999",
                 "2054400",
                 "1900800",
+                "1651200",
                 "1516800"
             ],
             "DefaultIndex": 0,
@@ -209,13 +211,13 @@
             "PowerHint": "SUSTAINED_PERFORMANCE",
             "Node": "CPUBigClusterMaxFreq",
             "Duration": 0,
-            "Value": "1900800"
+            "Value": "1651200"
         },
         {
             "PowerHint": "SUSTAINED_PERFORMANCE",
             "Node": "CPULittleClusterMaxFreq",
             "Duration": 0,
-            "Value": "1708800"
+            "Value": "1516800"
         },
         {
             "PowerHint": "SUSTAINED_PERFORMANCE",
@@ -231,44 +233,44 @@
         {
             "PowerHint": "INTERACTION",
             "Node": "PMQoSCpuDmaLatency",
-            "Duration": 800,
+            "Duration": 150,
             "Value": "44"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "CPUBigClusterMinFreq",
-            "Duration": 800,
+            "Duration": 150,
             "Value": "1228800"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "CPULittleClusterMinFreq",
-            "Duration": 800,
-            "Value": "1324800"
+            "Duration": 150,
+            "Value": "1113600"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "UclampTAMin",
-            "Duration": 800,
+            "Duration": 150,
             "Value": "40"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "UclampFgMin",
-            "Duration": 800,
+            "Duration": 150,
             "Value": "0"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "UclampTALatency",
-            "Duration": 800,
+            "Duration": 150,
             "Value": "1"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "GPUMinFreq",
-            "Duration": 800,
-            "Value": "650000000"
+            "Duration": 150,
+            "Value": "490000000"
         },
         {
             "PowerHint": "LAUNCH",
@@ -409,7 +411,7 @@
             "PowerHint": "DISPLAY_INACTIVE",
             "Node": "CPUBigClusterMinFreq",
             "Duration": 0,
-            "Value": "691200"
+            "Value": "0"
         },
         {
             "PowerHint": "DISPLAY_INACTIVE",
@@ -438,7 +440,7 @@
             "PowerHint": "GAME",
             "Node": "CPULittleClusterMinFreq",
             "Duration": 0,
-            "Value": "1324800"
+            "Value": "1113600"
         },
         {
             "PowerHint": "GAME",
@@ -462,7 +464,7 @@
             "PowerHint": "GAME",
             "Node": "GPUMinFreq",
             "Duration": 0,
-            "Value": "650000000"
+            "Value": "490000000"
         },
         {
             "PowerHint": "GAME",
