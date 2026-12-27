@@ -1,4 +1,2 @@
 libcamera_algoup_jni.xiaomi.so
 libcamera_mianode_jni.xiaomi.so
-libhidltransport.so
-libmicampostproc_client.so
