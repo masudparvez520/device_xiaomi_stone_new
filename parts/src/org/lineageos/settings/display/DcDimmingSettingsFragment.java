@@ -26,7 +26,7 @@ import android.content.IntentFilter;
 import androidx.preference.Preference;
 import androidx.preference.Preference.OnPreferenceChangeListener;
 import com.android.settingslib.widget.SettingsBasePreferenceFragment;
-import androidx.preference.PreferenceManager;
+import android.preference.PreferenceManager;
 
 import androidx.preference.TwoStatePreference;
 import android.provider.Settings;
@@ -68,9 +68,8 @@ public class DcDimmingSettingsFragment extends SettingsBasePreferenceFragment im
             FileUtils.writeLine(DC_DIMMING_NODE, enabled ? "1" : "0");
             if (enabled) {
                 disableHBM();
-            } else {
-                hbmFile.setWritable(true);
             }
+            updateHBMPreference(!enabled);
         }
         return true;
     }
@@ -87,11 +86,17 @@ public class DcDimmingSettingsFragment extends SettingsBasePreferenceFragment im
     private void updateHBMUI(boolean enabled) {
         Intent intent = new Intent("org.lineageos.settings.hbm.UPDATE_TILE");
         intent.putExtra("enabled", enabled);
-        if (getActivity() != null) {
-            getActivity().sendBroadcast(intent);
-        }
+        getActivity().sendBroadcast(intent);
         // Update HBM preference UI
         SharedPreferences sharedPrefs = PreferenceManager.getDefaultSharedPreferences(getContext());
         sharedPrefs.edit().putBoolean(HBM_KEY, enabled).apply();
+        updateHBMPreference(enabled);
+    }
+
+    private void updateHBMPreference(boolean enabled) {
+        // Update HBM preference UI
+        if (mDcDimmingPreference != null) {
+            mDcDimmingPreference.setChecked(enabled);
+        }
     }
 }

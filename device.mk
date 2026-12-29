@@ -530,20 +530,3 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, vendor/xiaomi/stone/stone-vendor.mk)
 
 
-# Leica camera (Elija module)
-PRODUCT_PACKAGES += MiuiCamera
-PRODUCT_COPY_FILES += \
-    device/xiaomi/stone/leica/system/etc/permissions/privapp-permissions-pudding-camera.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-pudding-camera.xml \
-    device/xiaomi/stone/leica/system/etc/public.libraries-xiaomi.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/public.libraries-xiaomi.txt \
-    device/xiaomi/stone/leica/system/lib64/libcamera_algoup_jni.xiaomi.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libcamera_algoup_jni.xiaomi.so \
-    device/xiaomi/stone/leica/system/lib64/libcamera_mianode_jni.xiaomi.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libcamera_mianode_jni.xiaomi.so \
-    device/xiaomi/stone/leica/system/lib64/libcamera_jni_shim.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libcamera_jni_shim.so \
-    device/xiaomi/stone/leica/system/lib64/libmicampostproc_client.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/libmicampostproc_client.so \
-    device/xiaomi/stone/leica/system/lib64/vendor.xiaomi.hardware.campostproc@1.0.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/vendor.xiaomi.hardware.campostproc@1.0.so \
-    device/xiaomi/stone/leica/vendor/lib/libcdsprpc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcdsprpc.so \
-    device/xiaomi/stone/leica/vendor/lib/libfastcvdsp_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfastcvdsp_stub.so \
-    device/xiaomi/stone/leica/vendor/lib/libfastcvopt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfastcvopt.so \
-    device/xiaomi/stone/leica/vendor/lib/vendor.qti.hardware.dsp@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.qti.hardware.dsp@1.0.so 
-
-PRODUCT_PACKAGES += libhidltransport
-PRODUCT_PACKAGES += libui-v34

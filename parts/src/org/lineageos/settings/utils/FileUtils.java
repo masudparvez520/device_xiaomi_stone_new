@@ -16,10 +16,11 @@
 
 package org.lineageos.settings.utils;
 
+import android.util.Log;
+
 import android.content.Context;
 import android.content.Intent;
 import android.os.UserHandle;
-import android.util.Log;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;

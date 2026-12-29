@@ -1,6 +1,5 @@
 /*
- * Copyright (C) 2025 KamiKaonashi
- * Copyright (C) 2026 The LineageOS Project
+ * Copyright (C) 2025 The LineageOS Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -15,21 +14,21 @@
  * limitations under the License.
  */
 
-package org.lineageos.settings.xiaomiparts;
+package org.lineageos.settings.zram;
 
 import android.os.Bundle;
 import android.view.MenuItem;
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 
-public class XiaomiPartsActivity extends CollapsingToolbarBaseActivity {
-    private static final String TAG_XIAOMI_PARTS = "xiaomi_parts";
+public class ZramActivity extends CollapsingToolbarBaseActivity {
+    private static final String TAG_ZRAM = "zram";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         getSupportFragmentManager().beginTransaction().replace(
                 com.android.settingslib.collapsingtoolbar.R.id.content_frame,
-                new XiaomiPartsFragment(), TAG_XIAOMI_PARTS).commit();
+                new ZramSettingsFragment(), TAG_ZRAM).commit();
     }
 
     @Override

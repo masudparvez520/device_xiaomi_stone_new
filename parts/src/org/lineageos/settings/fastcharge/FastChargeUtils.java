@@ -64,9 +64,8 @@ public class FastChargeUtils {
     private ContentResolver mContentResolver;
 
     public FastChargeUtils(Context context) {
-        Context appContext = context.getApplicationContext();
-        mSharedPrefs = PreferenceManager.getDefaultSharedPreferences(appContext);
-        mContentResolver = appContext.getContentResolver();
+        mSharedPrefs = PreferenceManager.getDefaultSharedPreferences(context);
+        mContentResolver = context.getContentResolver();
     }
 
     public int getNormalFastChargeMode() {
@@ -139,10 +138,8 @@ public class FastChargeUtils {
     public void enableBypassCharge(boolean enable) {
         try {
             if (enable) {
-                // Backup current Charging Control settings only if not already backed up
-                if (!mSharedPrefs.contains("backup_" + KEY_CHARGING_CONTROL_ENABLED)) {
-                    backupChargingControlSettings();
-                }
+                // Backup current Charging Control settings
+                backupChargingControlSettings();
                 
                 // Configure Charging Control for bypass mode
                 setChargingControlEnabled(true);
@@ -166,7 +163,13 @@ public class FastChargeUtils {
     }
     
     public boolean isNodeAccessible(String node) {
-        return FileUtils.readOneLine(node) != null;
+        try {
+            String value = FileUtils.readOneLine(node);
+            return true;
+        } catch (Exception e) {
+            Log.e(TAG, "Node " + node + " not accessible", e);
+            return false;
+        }
     }
     
     public boolean isThermalBoostSupported() {
@@ -227,10 +230,5 @@ public class FastChargeUtils {
                 "backup_" + KEY_CHARGING_CONTROL_MODE, MODE_AUTO));
         setChargingControlEnabled(mSharedPrefs.getBoolean(
                 "backup_" + KEY_CHARGING_CONTROL_ENABLED, false));
-        mSharedPrefs.edit()
-                .remove("backup_" + KEY_CHARGING_CONTROL_MODE)
-                .remove("backup_" + KEY_CHARGING_CONTROL_LIMIT)
-                .remove("backup_" + KEY_CHARGING_CONTROL_ENABLED)
-                .apply();
     }
 }

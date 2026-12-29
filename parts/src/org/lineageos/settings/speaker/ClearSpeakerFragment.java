@@ -54,7 +54,7 @@ public class ClearSpeakerFragment extends SettingsBasePreferenceFragment impleme
         mClearSpeakerPref = (TwoStatePreference) findPreference(PREF_CLEAR_SPEAKER);
         mClearSpeakerPref.setOnPreferenceChangeListener(this);
 
-        mHandler = new Handler(Looper.getMainLooper());
+        mHandler = new Handler();
         mAudioManager = (AudioManager) getContext().getSystemService(Context.AUDIO_SERVICE);
     }
 
@@ -103,9 +103,6 @@ public class ClearSpeakerFragment extends SettingsBasePreferenceFragment impleme
             mMediaPlayer.start();
         } catch (IOException ioe) {
             Log.e(TAG, "Failed to play speaker clean sound!", ioe);
-            mMediaPlayer.release();
-            mMediaPlayer = null;
-            mAudioManager.setParameters("status_earpiece_clean=off");
             return false;
         }
         return true;
@@ -115,10 +112,10 @@ public class ClearSpeakerFragment extends SettingsBasePreferenceFragment impleme
         if (mMediaPlayer != null) {
             if (mMediaPlayer.isPlaying()) {
                 mMediaPlayer.stop();
+                mMediaPlayer.reset();
+                mMediaPlayer.release();
+                mMediaPlayer=null;
             }
-            mMediaPlayer.reset();
-            mMediaPlayer.release();
-            mMediaPlayer = null;
         }
         mAudioManager.setParameters("status_earpiece_clean=off");
         mClearSpeakerPref.setEnabled(true);

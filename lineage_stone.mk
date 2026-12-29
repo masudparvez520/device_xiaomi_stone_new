@@ -33,7 +33,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Redmi/sunstone_global/sunstone:14/UKQ1.240624.001/OS2.0.5.0.UMQMIXM:user/release-keys \
     DeviceProduct=sunstone
 
-WITH_GMS:= false
+WITH_GMS := true
 TARGET_DISABLE_MATLOG:= true
 TARGET_SUPPORTS_QUICK_TAP:= false
 TARGET_ENABLE_BLUR:= true
@@ -45,3 +45,4 @@ SURFACE_FLINGER_BOOST:= true
 USE_REALITY_ENGINE:= true
 HBM_SUPPORTED:= true
 BYPASS_CHARGE_SUPPORTED:= true
+LUNARIS_MAINTAINER := @Parvez52

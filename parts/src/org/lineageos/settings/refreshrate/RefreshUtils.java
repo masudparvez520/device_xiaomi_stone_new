@@ -59,8 +59,8 @@ public final class RefreshUtils {
     private boolean isLandscape = false;
 
     protected RefreshUtils(Context context) {
-        mContext = context.getApplicationContext();
-        mSharedPrefs = PreferenceManager.getDefaultSharedPreferences(mContext);
+        mSharedPrefs = PreferenceManager.getDefaultSharedPreferences(context);
+        mContext = context;
     }
 
     public static void startService(Context context) {
@@ -91,7 +91,7 @@ public final class RefreshUtils {
     private float getUserMinRefreshRate() {
         return Settings.System.getFloat(mContext.getContentResolver(), KEY_MIN_REFRESH_RATE, REFRESH_STATE_DEFAULT);
     }
-
+    
     private void initializeOrientationListener(String packageName) {
         if (orientationListener != null) {
             orientationListener.disable();
@@ -227,22 +227,16 @@ public final class RefreshUtils {
             modes = value.split(":");
 
             if (modes[0].contains(packageName + ",")) {
-                cleanup();
                 maxRate = REFRESH_STATE_STANDARD;
                 isAppInList = true;
             } else if (modes[1].contains(packageName + ",")) {
-                cleanup();
                 maxRate = REFRESH_STATE_EXTREME;
                 isAppInList = true;
             } else if (modes[2].contains(packageName + ",")) {
                 initializeOrientationListener(packageName);
                 isAppInList = true;
                 return;
-            } else {
-                cleanup();
             }
-        } else {
-            cleanup();
         }
 	    Settings.System.putFloat(mContext.getContentResolver(), KEY_MIN_REFRESH_RATE, minRate);
         Settings.System.putFloat(mContext.getContentResolver(), KEY_PEAK_REFRESH_RATE, maxRate);

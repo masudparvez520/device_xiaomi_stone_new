@@ -93,7 +93,7 @@ public class RefreshService extends Service {
     private void registerReceiver() {
         IntentFilter filter = new IntentFilter();
         filter.addAction(Intent.ACTION_SCREEN_OFF);
-        filter.addAction(Intent.ACTION_SCREEN_ON);
+        filter.addAction(Intent.ACTION_SCREEN_ON);        
         this.registerReceiver(mIntentReceiver, filter);
     }
 
@@ -107,7 +107,7 @@ public class RefreshService extends Service {
                 }
                 String foregroundApp = info.topActivity.getPackageName();
                 int state = mRefreshUtils.getStateForPackage(foregroundApp);
-
+                
                 if (!mRefreshUtils.isAppInList) {
                     mRefreshUtils.getOldRate();
                 }

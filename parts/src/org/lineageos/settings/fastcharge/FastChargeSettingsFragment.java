@@ -43,9 +43,9 @@ public class FastChargeSettingsFragment extends SettingsBasePreferenceFragment
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         setPreferencesFromResource(R.xml.fastcharge_settings, rootKey);
-
+        
         mFastChargeUtils = new FastChargeUtils(getActivity());
-
+        
         mNormalChargerPreference = (ListPreference) findPreference(KEY_NORMAL_CHARGER);
         mUsbChargerPreference = (TwoStatePreference) findPreference(KEY_USB_CHARGER);
         mThermalBoostPreference = (TwoStatePreference) findPreference(KEY_THERMAL_BOOST);
@@ -111,19 +111,19 @@ public class FastChargeSettingsFragment extends SettingsBasePreferenceFragment
     @Override
     public boolean onPreferenceChange(Preference preference, Object newValue) {
         final String key = preference.getKey();
-
+        
         switch (key) {
             case KEY_NORMAL_CHARGER:
                 String mode = (String) newValue;
                 mFastChargeUtils.setNormalFastChargeMode(mode);
                 updateNormalChargeSummary(Integer.parseInt(mode));
                 return true;
-
+                
             case KEY_USB_CHARGER:
                 boolean value = (Boolean) newValue;
                 mFastChargeUtils.enableUsbFastCharge(value);
                 return true;
-
+                
             case KEY_THERMAL_BOOST:
                 boolean thermalValue = (Boolean) newValue;
                 if (thermalValue) {
@@ -143,7 +143,7 @@ public class FastChargeSettingsFragment extends SettingsBasePreferenceFragment
                     mFastChargeUtils.enableThermalBoost(false);
                     return true;
                 }
-
+                
             case KEY_BYPASS_CHARGE:
                 boolean bypassValue = (Boolean) newValue;
                 if (bypassValue) {

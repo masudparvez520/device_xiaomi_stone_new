@@ -18,7 +18,8 @@
 package org.lineageos.settings.hbm;
 
 import android.os.Bundle;
-import androidx.fragment.app.Fragment;
+import androidx.preference.PreferenceFragment;
+import androidx.preference.PreferenceManager;
 
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 
@@ -30,7 +31,7 @@ public class HBMActivity extends CollapsingToolbarBaseActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        Fragment fragment = getSupportFragmentManager().findFragmentById(com.android.settingslib.collapsingtoolbar.R.id.content_frame);
+        androidx.fragment.app.Fragment fragment = getSupportFragmentManager().findFragmentById(com.android.settingslib.collapsingtoolbar.R.id.content_frame);
         if (fragment == null) {
             mHBMFragment = new HBMFragment();
             getSupportFragmentManager().beginTransaction()

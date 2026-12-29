@@ -61,3 +61,5 @@
 
 # Xiaomi MAC
 /data/vendor/mac_addr(/.*)?                                                    u:object_r:vendor_wifi_vendor_data_file:s0
+
+/sys/devices/system/cpu/cpu[0-7]/online		u:object_r:vendor_sysfs_corecontrol:s0
