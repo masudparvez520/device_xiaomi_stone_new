@@ -4,10 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 # Viper
-$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
 
 # BCR
-$(call inherit-product-if-exists, vendor/bcr/bcr.mk)
 
 # Add common definitions for Qualcomm
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
@@ -504,8 +502,6 @@ PRODUCT_SHIPPING_API_LEVEL := 31
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/google/interfaces \
-    hardware/google/pixel/pixelstats \
-    hardware/google/pixel/power-libperfmgr \
     hardware/google/pixel/thermal \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/qcom-caf/common/libqti-perfd-client \
@@ -537,8 +533,6 @@ PRODUCT_BOOT_JARS += \
 
 # Thermal (Pixel thermal HAL)
 PRODUCT_PACKAGES += \
-    android.hardware.thermal-service.pixel \
-    thermal_symlinks
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/thermal/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json \
@@ -598,3 +592,5 @@ $(call inherit-product, vendor/xiaomi/stone/stone-vendor.mk)
 PRODUCT_PACKAGES += \
     libCLcamx \
     libtinyxml2-v34
+
+PRODUCT_PACKAGES += Aperture

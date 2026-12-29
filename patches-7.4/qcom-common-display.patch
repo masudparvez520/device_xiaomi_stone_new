@@ -1,0 +1,13 @@
+diff --git a/BoardConfigQcom.mk b/BoardConfigQcom.mk
+index bea6391..55cc23f 100644
+--- a/BoardConfigQcom.mk
++++ b/BoardConfigQcom.mk
+@@ -398,7 +398,7 @@ ifneq ($(filter $(QSSI_SUPPORTED_PLATFORMS),$(TARGET_BOARD_PLATFORM)),)
+         vendor/qcom/opensource/commonsys/display \
+         vendor/qcom/opensource/commonsys-intf/display
+ 
+-    ifeq ($(filter $(UM_5_10_FAMILY) $(UM_5_15_FAMILY) $(UM_6_1_FAMILY) $(UM_6_6_FAMILY),$(TARGET_BOARD_PLATFORM)),)
++    ifeq ($(filter $(UM_5_10_FAMILY) $(UM_5_15_FAMILY) $(UM_6_1_FAMILY) $(UM_6_6_FAMILY),$(TARGET_BOARD_PLATFORM))$(filter hardware/qcom-caf/sm6375,$(QCOM_SOONG_NAMESPACE)),)
+         PRODUCT_SOONG_NAMESPACES += \
+             vendor/qcom/opensource/display
+     endif

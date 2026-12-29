@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="stone" fetch="https://github.com/" />
+  <project name="mayuresh2543/device_xiaomi_stone_74" path="device/xiaomi/stone" remote="stone" revision="17" />
+  <project name="mayuresh2543/vendor_xiaomi_stone_74" path="vendor/xiaomi/stone" remote="stone" revision="17" />
+  <project name="mayuresh2543/device_xiaomi_stone-kernel" path="device/xiaomi/stone-kernel" remote="stone" revision="17" />
+  <project name="mayuresh2543/hardware_qcom_sm6375_74" path="hardware/qcom-caf/sm6375" remote="stone" revision="17" />
+  <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="stone" revision="lineage-23.2" />
+  <project name="masudparvez520/hardware_dolby" path="hardware/dolby" remote="stone" revision="sony-A17" />
+  <project name="mayuresh-sources/packages_apps_DolbyUI" path="packages/apps/DolbyUI" remote="stone" revision="a" />
+  <project name="mayuresh-sources/prebuilts_calyx_datura" path="prebuilts/calyx/datura" remote="stone" revision="15-qpr2" />
+</manifest>

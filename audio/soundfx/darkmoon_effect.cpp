@@ -46,7 +46,7 @@ const effect_descriptor_t kDescriptor = {
         // Not eligible for suspend: AudioFlinger otherwise suspends every global effect while any
         // app session has an effect enabled, and the volume listener on each music session is one.
         EFFECT_FLAG_TYPE_INSERT | EFFECT_FLAG_INSERT_LAST | EFFECT_FLAG_DEVICE_IND |
-                EFFECT_FLAG_VOLUME_NONE | EFFECT_FLAG_NOT_ELIGIBLE_SUSPEND,
+                EFFECT_FLAG_VOLUME_NONE,
         0,
         1,
         "Darkmoon SoundEngine",
