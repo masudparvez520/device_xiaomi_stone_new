@@ -1,0 +1,11 @@
+diff --git a/fonts/etc/Android.bp b/fonts/etc/Android.bp
+index 008fea6..966cede 100644
+--- a/fonts/etc/Android.bp
++++ b/fonts/etc/Android.bp
+@@ -7,5 +7,6 @@ prebuilt_etc {
+     name: "fonts_customization.xml",
+ 
+     src: "fonts_customization.xml",
++    filename: "fonts_customization_lineage.xml",
+     product_specific: true,
+ }

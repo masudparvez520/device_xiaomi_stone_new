@@ -51,3 +51,5 @@ PRODUCT_PRODUCT_PROPERTIES += ro.maintainer=@Parvez52
 
 # ZeroOne ships its own fonts_customization.xml; drop LineageOS one to avoid duplicate install
 PRODUCT_PACKAGES := $(filter-out fonts_customization.xml,$(PRODUCT_PACKAGES))
+# ZeroOne bootanimation replaces LineageOS one
+PRODUCT_PACKAGES := $(filter-out bootanimation.zip bootanimation-dark.zip,$(PRODUCT_PACKAGES))
