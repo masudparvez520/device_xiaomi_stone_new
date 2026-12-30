@@ -11,8 +11,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device.
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
+# ZeroOne maintainer + GApps (must be set before inheriting common)
+ZEROONE_MAINTAINER := @Parvez52
+WITH_GMS := true
+TARGET_SUPPORTS_BLUR := true
+
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2400
@@ -33,11 +38,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Redmi/sunstone_global/sunstone:14/UKQ1.240624.001/OS2.0.5.0.UMQMIXM:user/release-keys \
     DeviceProduct=sunstone
 
-WITH_GMS:= false
 TARGET_DISABLE_MATLOG:= true
 TARGET_SUPPORTS_QUICK_TAP:= false
-TARGET_ENABLE_BLUR:= true
-TARGET_LOW_END_BLUR:= true
 TARGET_OPTIMIZED_DEXOPT:= true
 TARGET_FACE_UNLOCK_SUPPORTED:= true
 TARGET_ENABLE_FP_OVERRIDE:= false
@@ -45,5 +47,7 @@ SURFACE_FLINGER_BOOST:= true
 USE_REALITY_ENGINE:= true
 HBM_SUPPORTED:= true
 BYPASS_CHARGE_SUPPORTED:= true
-LUNARIS_MAINTAINER := @Parvez52
-PRODUCT_PRODUCT_PROPERTIES += ro.lunaris.maintainer=@Parvez52
+PRODUCT_PRODUCT_PROPERTIES += ro.maintainer=@Parvez52
+
+# ZeroOne ships its own fonts_customization.xml; drop LineageOS one to avoid duplicate install
+PRODUCT_PACKAGES := $(filter-out fonts_customization.xml,$(PRODUCT_PACKAGES))
