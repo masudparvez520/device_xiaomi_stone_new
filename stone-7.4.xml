@@ -9,4 +9,5 @@
   <project name="masudparvez520/hardware_dolby" path="hardware/dolby" remote="stone" revision="sony-A17" />
   <project name="mayuresh-sources/packages_apps_DolbyUI" path="packages/apps/DolbyUI" remote="stone" revision="a" />
   <project name="mayuresh-sources/prebuilts_calyx_datura" path="prebuilts/calyx/datura" remote="stone" revision="15-qpr2" />
+  <project name="LineageOS/android_hardware_google_pixel" path="hardware/google/pixel" remote="stone" revision="lineage-23.2" />
 </manifest>
