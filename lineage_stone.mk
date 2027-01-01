@@ -18,6 +18,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device.
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
+# Parvez EvoX 7.4 flags (must be set before GMS inherit reads them)
+WITH_GMS := true
+TARGET_INCLUDE_PHOTOS := true
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
@@ -39,3 +43,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="sunstone_global-user 14 UKQ1.240624.001 OS2.0.5.0.UMQMIXM release-keys" \
     BuildFingerprint=Redmi/sunstone_global/sunstone:14/UKQ1.240624.001/OS2.0.5.0.UMQMIXM:user/release-keys \
     DeviceProduct=sunstone
+
+# Parvez EvoX 7.4: Jelly removed (Chrome/Photos/WebViewGoogle kept via GMS full, Gmail/Maps not in GMS full)
+PRODUCT_PACKAGES := $(filter-out Jelly,$(PRODUCT_PACKAGES))
+PRODUCT_PRODUCT_PROPERTIES += ro.evolution.maintainer=@Parvez52 ro.maintainer=@Parvez52

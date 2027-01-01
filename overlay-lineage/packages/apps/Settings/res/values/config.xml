@@ -6,4 +6,5 @@
 <resources>
     <!-- Show battery cycle count -->
     <bool name="config_show_battery_cycle_count" translatable="false">true</bool>
+    <string name="build_maintainer_summary" translatable="false">@Parvez52</string>
 </resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github-stone" fetch="https://github.com/" />
+  <project path="device/xiaomi/stone" name="mayuresh2543/device_xiaomi_stone_74" remote="github-stone" revision="17" />
+  <project path="vendor/xiaomi/stone" name="mayuresh2543/vendor_xiaomi_stone_74" remote="github-stone" revision="17" />
+  <project path="device/xiaomi/stone-kernel" name="mayuresh2543/device_xiaomi_stone-kernel" remote="github-stone" revision="17" />
+  <project path="hardware/qcom-caf/sm6375" name="mayuresh2543/hardware_qcom_sm6375_74" remote="github-stone" revision="17" />
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github-stone" revision="lineage-24.0" />
+  <project path="hardware/dolby" name="masudparvez520/hardware_dolby" remote="github-stone" revision="sony-A17" />
+  <project path="packages/apps/DolbyUI" name="mayuresh-sources/packages_apps_DolbyUI" remote="github-stone" revision="a" />
+</manifest>
