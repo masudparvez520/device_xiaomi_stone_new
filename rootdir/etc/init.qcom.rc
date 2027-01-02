@@ -733,3 +733,7 @@ on boot
     chmod 0664 /sys/class/kgsl/kgsl-3d0/force_no_nap
     chown system system /sys/class/kgsl/kgsl-3d0/bus_split
     chmod 0664 /sys/class/kgsl/kgsl-3d0/bus_split
+
+# Stereo speaker: earpiece as secondary speaker (ported from Kami tree)
+on property:persist.sys.stereo_speaker=1
+    mount none /vendor/etc/audio/mixer_paths_stereo.xml /vendor/etc/audio/mixer_paths.xml bind
