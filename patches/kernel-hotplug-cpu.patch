@@ -1,0 +1,21 @@
+From 110185bfb206c0cba8d2b959ea7125f8cc5f909b Mon Sep 17 00:00:00 2001
+From: masudparvez520 <masudparvez520@users.noreply.github.com>
+Date: Sat, 2 Jan 2027 09:55:06 +0000
+Subject: [PATCH] stone: Enable CONFIG_HOTPLUG_CPU for Core Control
+
+---
+ arch/arm64/configs/stone_defconfig | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/arch/arm64/configs/stone_defconfig b/arch/arm64/configs/stone_defconfig
+index 97b59ced0..df9b726e7 100644
+--- a/arch/arm64/configs/stone_defconfig
++++ b/arch/arm64/configs/stone_defconfig
+@@ -744,3 +744,4 @@ CONFIG_PANIC_ON_OOPS=y
+ CONFIG_PANIC_TIMEOUT=-1
+ # CONFIG_DEBUG_PREEMPT is not set
+ CONFIG_THINLTO=y
++CONFIG_HOTPLUG_CPU=y
+-- 
+2.34.1
+

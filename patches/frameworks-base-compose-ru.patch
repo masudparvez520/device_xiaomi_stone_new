@@ -1,0 +1,2472 @@
+diff --git a/core/res/res/values-ru/aospa_strings.xml b/core/res/res/values-ru/aospa_strings.xml
+new file mode 100644
+index 000000000..d48f8bc83
+--- /dev/null
++++ b/core/res/res/values-ru/aospa_strings.xml
+@@ -0,0 +1,23 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2021 Paranoid Android
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
++
++    <!-- Button that copies the url to the log of a crashed application -->
++    <string name="aerr_copy">Copy crash log URL</string>
++    <string name="url_copy_success">URL copied successfully</string>
++    <string name="url_copy_failed">An error occured while uploading the log to Memochō</string>
++</resources>
+diff --git a/core/res/res/values-ru/custom_strings.xml b/core/res/res/values-ru/custom_strings.xml
+new file mode 100644
+index 000000000..d4e941af9
+--- /dev/null
++++ b/core/res/res/values-ru/custom_strings.xml
+@@ -0,0 +1,36 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++/* //device/apps/common/assets/res/any/strings.xml
++**
++** Copyright 2006, The Android Open Source Project
++**
++** Licensed under the Apache License, Version 2.0 (the "License");
++** you may not use this file except in compliance with the License.
++** You may obtain a copy of the License at
++**
++**     http://www.apache.org/licenses/LICENSE-2.0
++**
++** Unless required by applicable law or agreed to in writing, software
++** distributed under the License is distributed on an "AS IS" BASIS,
++** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++** See the License for the specific language governing permissions and
++** limitations under the License.
++*/
++-->
++<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
++
++    <!-- Title of the warning shown just before a low-battery shutdown. [CHAR LIMIT=NONE] -->
++    <string name="low_battery_shutdown_title">Критически низкий заряд батареи</string>
++    <!-- Low-battery shutdown warning. The number is the remaining battery percentage. [CHAR LIMIT=NONE] -->
++    <string name="low_battery_shutdown_message">Осталось %1$d%% заряда батареи. Устройство выключится через 15 секунд.\n\nПодключите зарядное устройство сейчас.</string>
++    <!-- Dismisses the low-battery shutdown warning so the user can connect a charger. [CHAR LIMIT=30] -->
++    <string name="low_battery_connect_charger">Подключить зарядное устройство</string>
++    <!-- Immediately shuts down the device from the low-battery warning. [CHAR LIMIT=30] -->
++    <string name="low_battery_shutdown_now">Выключить сейчас</string>
++    <!-- Title of the critical battery warning. [CHAR LIMIT=NONE] -->
++    <string name="critical_battery_warning_title">Батарея разряжена</string>
++    <!-- Critical battery warning. The number is the remaining battery percentage. [CHAR LIMIT=NONE] -->
++    <string name="critical_battery_warning_message">Осталось %1$d%% заряда батареи. Подключите зарядное устройство, чтобы устройство не выключилось.</string>
++    <!-- Opens Battery Saver settings from the critical battery warning. [CHAR LIMIT=30] -->
++    <string name="low_battery_saver">Экономия заряда</string>
++</resources>
+diff --git a/core/res/res/values-ru/lunaris_strings.xml b/core/res/res/values-ru/lunaris_strings.xml
+new file mode 100644
+index 000000000..7ae1cb62f
+--- /dev/null
++++ b/core/res/res/values-ru/lunaris_strings.xml
+@@ -0,0 +1,58 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2024-2026 Lunaris AOSP
++     SPDX-License-Identifier: Apache-2.0
++-->
++<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
++
++     <!-- Pocket Lock -->
++     <string name="pocket_mode_title">Карманный режим активен</string>
++     <string name="pocket_mode_illustration_description">Иллюстрация телефона в кармане</string>
++     <string name="pocket_mode_instructions_header">Чтобы использовать телефон:</string>
++     <string name="pocket_mode_instruction_step1">1. Убедитесь, что показанная выше синяя область (датчик приближения) ничем не закрыта и очищена от грязи или пыли.</string>
++     <string name="pocket_mode_instruction_step2">2. Нажмите и удерживайте кнопку питания, чтобы выйти из карманного режима.</string>
++
++     <!-- Cycle through ringer modes -->
++     <string name="volume_dialog_ringer_guidance_normal">Вызовы и уведомления будут звучать</string>
++
++     <!-- Settings Restart -->
++    <string name="settings_restart_title">Требуется перезапуск Настроек</string>
++    <string name="settings_restart_message">Чтобы все изменения вступили в силу, необходимо перезапустить приложение «Настройки». Перезапустить сейчас?</string>
++
++    <!-- System Reboot -->
++    <string name="system_restart_title">Требуется перезагрузка системы</string>
++    <string name="system_restart_message">Чтобы все изменения вступили в силу, необходима перезагрузка системы. Перезагрузить сейчас?</string>
++
++    <!-- SystemUI Restart -->
++    <string name="systemui_restart_title">Требуется перезапуск SystemUI</string>
++    <string name="systemui_restart_message">Чтобы все изменения вступили в силу, необходим перезапуск SystemUI. Перезапустить SystemUI сейчас?</string>
++
++    <!-- Launcher Restart -->
++    <string name="launcher_restart_title">Требуется перезапуск лаунчера</string>
++    <string name="launcher_restart_message">Чтобы все изменения вступили в силу, необходим перезапуск лаунчера. Перезапустить лаунчер сейчас?</string>
++
++    <!-- Sleep Mode -->
++    <string name="notification_channel_sleep">Режим сна</string>
++    <string name="sleep_mode_notification_title">Режим сна включён</string>
++    <string name="sleep_mode_notification_content">Нажмите, чтобы отключить режим сна</string>
++    <string name="sleep_mode_enabled_toast">Режим сна включён</string>
++    <string name="sleep_mode_disabled_toast">Режим сна выключен</string>
++
++    <!-- PowerInsight Notification -->
++    <string name="power_insight_notif_channel">Анализ питания</string>
++    <string name="power_insight_alarm_channel">Оповещения батареи</string>
++    <string name="power_insight_notif_active">Активно: %1$s%%/ч</string>
++    <string name="power_insight_notif_idle">Ожидание: %1$s%%/ч</string>
++    <string name="power_insight_notif_screen_on">Экран вкл.: %1$s • %2$s%%</string>
++    <string name="power_insight_notif_screen_off">Экран выкл.: %1$s • %2$s%%</string>
++    <string name="power_insight_notif_awake">Бодрствование: %1$s (%2$s%%)</string>
++    <string name="power_insight_notif_deep_sleep">Глубокий сон: %1$s (%2$s%%)</string>
++    <string name="power_insight_notif_charging">Зарядка</string>
++    <string name="power_insight_notif_discharging">Разрядка</string>
++    <string name="power_insight_alarm_full_title">Батарея полностью заряжена</string>
++    <string name="power_insight_alarm_full_text">Устройство заряжено на 100%</string>
++    <string name="power_insight_alarm_low_title">Оповещение о низком заряде батареи</string>
++    <string name="power_insight_alarm_high_title">Оповещение об уровне заряда</string>
++    <string name="power_insight_alarm_level_text">Заряд батареи достиг %1$d%%</string>
++    <string name="lockscreen_app_unlock_to_open">Разблокируйте, чтобы открыть <xliff:g id="app_name" example="Files">%1$s</xliff:g></string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/AppDataBackup/res/values-ru/strings.xml b/packages/AppDataBackup/res/values-ru/strings.xml
+new file mode 100644
+index 000000000..24386d9b7
+--- /dev/null
++++ b/packages/AppDataBackup/res/values-ru/strings.xml
+@@ -0,0 +1,174 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2026 VoltageOS
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources>
++    <string name="app_name">Резервное копирование данных</string>
++    <string name="action_select_latest">Выбрать последнее</string>
++    <string name="tab_apps">Приложения</string>
++    <string name="tab_backups">Копии</string>
++    <string name="navigate_back">Назад</string>
++    <string name="refresh">Обновить</string>
++    <string name="retry">Повторить</string>
++    <string name="cancel">Отмена</string>
++    <string name="restore">Восстановить</string>
++    <string name="verify">Проверить</string>
++    <string name="delete">Удалить</string>
++    <string name="action_back_up">Создать копию</string>
++    <string name="action_select_all">Выбрать все</string>
++    <string name="action_select_results">Выбрать найденное</string>
++    <string name="action_clear">Снять выбор</string>
++    <string name="choose_apps">Выбор приложений</string>
++    <string name="swift_import">Импорт из Swift Backup</string>
++    <string name="swift_export">Экспорт в Swift Backup</string>
++    <string name="swift_choose_folder">Выбрать папку</string>
++    <string name="swift_select_version">Выберите папку одного приложения и одной версии резервной копии, содержащую файлы .app, .dat и сопутствующие файлы.</string>
++    <string name="swift_import_help">Выберите папку версии резервной копии одного приложения из Swift Backup. Поддерживаются гостевые копии без пользовательского пароля и незашифрованные копии. Разрешения и особые настройки не импортируются. После импорта выберите «Восстановить» в библиотеке.</string>
++    <string name="swift_export_help">Выберите локальную папку в хранилище Swift Backup. Будет создана новая версия резервной копии приложения для гостевого режима Swift. Экспортируемые файлы не защищены паролем. Разрешения и особые настройки не экспортируются.</string>
++    <string name="swift_import_complete">Резервная копия Swift импортирована. Нажмите «Восстановить», чтобы восстановить приложение.</string>
++    <string name="swift_choose_file">Выбрать файл</string>
++    <string name="swift_system_import_complete">Резервная копия Swift импортирована. Нажмите «Восстановить» в библиотеке.</string>
++    <string name="swift_system_import_help">Выберите файл журнала вызовов (.cls), сообщений (.msg) или Wi-Fi (.wfi) для выбранной категории. Поддерживаются гостевые и незашифрованные резервные копии, включая контейнеры SBA и незашифрованные ZIP-архивы. Копии, привязанные к аккаунту, пользовательские пароли, зашифрованные контейнеры ZIP/7z, корпоративные сети Wi-Fi, WEP, смешанные режимы безопасности Wi-Fi, а также незагруженные MMS и отчёты о доставке не поддерживаются. Неполные или неподдерживаемые MMS пропускаются с отображением отчёта; полные сообщения импортируются. Резервное копирование и восстановление SMS/MMS доступно только владельцу устройства. Импортированные копии не защищены кодовой фразой. Импорт добавляет копию в библиотеку — выберите «Восстановить», чтобы применить её.</string>
++    <string name="swift_export_complete">Экспорт завершён. Обновите локальные копии в Swift Backup в гостевом режиме.</string>
++
++    <string name="backup_headline">Сохраните важное</string>
++    <string name="backup_subheadline">Сохраняйте приложения, сообщения, историю звонков и сети Wi-Fi.</string>
++    <string name="system_data">Системные данные</string>
++    <string name="system_calls">Журнал вызовов</string>
++    <string name="system_messages">Сообщения</string>
++    <string name="system_wifi">Wi-Fi</string>
++    <string name="system_calls_help">История звонков текущего пользователя. Записи голосовой почты не включаются.</string>
++    <string name="system_messages_help">SMS и загруженные MMS (включая вложения и черновики) для владельца устройства. Незагруженные MMS, отчёты о доставке, RCS и сообщения из мессенджеров не включаются.</string>
++    <string name="system_wifi_help">Сохранённые сети и пароли, поддерживаемые резервным копированием Android. Корпоративные сети и сети Passpoint не включаются.</string>
++    <string name="system_retention_label">Количество хранимых версий для категории</string>
++    <string name="system_backup_title">Создание копии системных данных</string>
++    <string name="system_restore_title">Восстановление системных данных</string>
++    <string name="system_restore_complete">Системные данные восстановлены. Существующие записи сохранены.</string>
++    <string name="system_restore_message">Сохранённые записи будут объединены с данными текущего пользователя, дубликаты будут пропущены. Сообщения, ожидающие отправки, восстановятся как неотправленные или черновики. При отмене уже восстановленные записи останутся.</string>
++    <string name="system_wifi_restore_message">Восстановление сохранённых сетей Wi-Fi и паролей для текущего пользователя. Резервные копии Android могут обновлять совпадающие сохранённые сети; импорт из Swift сохраняет существующие сети. Android применяет восстановление Wi-Fi асинхронно — проверьте сохранённые сети позже.</string>
++    <string name="library_headline">Ваши копии</string>
++    <string name="library_subheadline">Всё, что вы сохранили, готово к восстановлению.</string>
++    <string name="selection_label">ГОТОВО К КОПИРОВАНИЮ</string>
++    <string name="summary_empty_count">Выберите приложения</string>
++    <string name="summary_empty_size">Выберите приложения, которые хотите сохранить.</string>
++    <string name="summary_size">Выбрано около %1$s</string>
++    <string name="library_summary_label">СОХРАНЕНО НА УСТРОЙСТВЕ</string>
++    <string name="library_summary_size">%1$s в библиотеке копий</string>
++    <string name="search_apps">Поиск приложений</string>
++    <string name="search_backups">Поиск копий</string>
++    <string name="clear_search">Очистить поиск</string>
++    <string name="app_size_version">%1$s · v%2$s</string>
++    <string name="backup_version">v%1$s</string>
++    <string name="size_unknown">Размер недоступен</string>
++    <string name="backup_incomplete">Неполная копия</string>
++    <string name="show_contents">Содержимое копии</string>
++    <string name="hide_contents">Скрыть содержимое</string>
++    <string name="delete_named_backup">Удалить копию %1$s</string>
++    <plurals name="app_count">
++        <item quantity="one">%d приложение</item>
++        <item quantity="few">%d приложения</item>
++        <item quantity="many">%d приложений</item>
++        <item quantity="other">%d приложения</item>
++    </plurals>
++    <plurals name="selected_count">
++        <item quantity="one">Выбрано %d приложение</item>
++        <item quantity="few">Выбрано %d приложения</item>
++        <item quantity="many">Выбрано %d приложений</item>
++        <item quantity="other">Выбрано %d приложения</item>
++    </plurals>
++    <plurals name="backup_count">
++        <item quantity="one">%d копия</item>
++        <item quantity="few">%d копии</item>
++        <item quantity="many">%d копий</item>
++        <item quantity="other">%d копии</item>
++    </plurals>
++    <plurals name="backup_action_count">
++        <item quantity="one">Создать копию %d приложения</item>
++        <item quantity="few">Создать копию %d приложений</item>
++        <item quantity="many">Создать копию %d приложений</item>
++        <item quantity="other">Создать копию %d приложения</item>
++    </plurals>
++
++    <string name="loading_apps">Поиск приложений…</string>
++    <string name="loading_backups">Открытие библиотеки…</string>
++    <string name="load_failed_title">Не удалось загрузить библиотеку</string>
++    <string name="load_failed_message">Обновите, чтобы попробовать снова загрузить приложения и копии.</string>
++    <string name="no_apps_title">Нет приложений для копирования</string>
++    <string name="no_apps_message">Здесь появятся приложения, доступные для резервного копирования.</string>
++    <string name="no_backups_title">Копий пока нет</string>
++    <string name="no_backups_message">Создайте первую резервную копию приложения — она появится здесь и будет готова в любой момент.</string>
++    <string name="no_results_title">Совпадений пока нет</string>
++    <string name="no_results_message">Попробуйте другое название приложения или имя пакета.</string>
++
++    <string name="backup_options_title">Создание копии</string>
++    <string name="section_include">Что включить</string>
++    <string name="comp_apk">Приложение (APK)</string>
++    <string name="comp_app_data">Данные приложения</string>
++    <string name="comp_de_data">Защищённые данные</string>
++    <string name="comp_external">Внешние файлы</string>
++    <string name="select_one_component">Выберите хотя бы один компонент.</string>
++    <string name="components_helper">Разрешения и настройки приложения включаются автоматически.</string>
++    <string name="chip_exclude_cache">Пропускать кэш</string>
++    <string name="exclude_cache_helper">Не сохранять временные файлы.</string>
++    <string name="section_encryption">Защита данных</string>
++    <string name="passphrase_optional">Кодовая фраза (необязательно)</string>
++    <string name="passphrase_label">Кодовая фраза</string>
++    <string name="show_passphrase">Показать кодовую фразу</string>
++    <string name="hide_passphrase">Скрыть кодовую фразу</string>
++    <string name="encryption_helper">Добавьте кодовую фразу, чтобы зашифровать эту копию. Она понадобится для восстановления.</string>
++    <string name="section_retention">История копий</string>
++    <string name="retention_label">Количество хранимых версий на приложение</string>
++    <string name="retention_helper">Оставьте пустым или введите 0, чтобы хранить все версии. Более старые копии сверх этого лимита удаляются после успешного создания новой копии.</string>
++    <string name="retention_invalid">Введите целое число от 0 до 2147483647.</string>
++    <string name="backup_location">Сохраняется в папке AppDataBackup во внутреннем хранилище.</string>
++
++    <string name="confirm_restore_title">Восстановить %1$s?</string>
++    <string name="confirm_restore_message">Выбранные компоненты будут восстановлены: приложение переустановится, если включён APK, а включённые данные приложения будут заменены. На время восстановления приложение будет остановлено.</string>
++    <string name="confirm_verify_title">Проверить %1$s?</string>
++    <string name="confirm_verify_message">Проверить, что эта копия полная и доступна для чтения.</string>
++    <string name="confirm_delete_title">Удалить копию?</string>
++    <string name="confirm_delete_message">Удалить эту копию %1$s? Это действие нельзя отменить.</string>
++    <string name="encrypted_backup_message">Эта копия зашифрована. Введите кодовую фразу, использованную при её создании.</string>
++    <string name="content_includes">Включает: %1$s</string>
++    <string name="content_apk">Приложение (APK)</string>
++    <string name="content_app_data">Данные приложения</string>
++    <string name="content_device_data">Защищённые данные</string>
++    <string name="content_external">Внешние файлы</string>
++    <string name="content_permissions">Разрешения и настройки</string>
++    <string name="content_encrypted">Зашифровано</string>
++
++    <string name="progress_backup_title">Создание копий приложений</string>
++    <string name="progress_restore_title">Восстановление приложения</string>
++    <string name="progress_verify_title">Проверка копии</string>
++    <string name="progress_delete_title">Удаление копии</string>
++    <string name="progress_preparing">Подготовка…</string>
++    <string name="progress_cancelling">Отмена…</string>
++    <string name="progress_installing">Установка %1$s…</string>
++    <string name="progress_restoring_data">Восстановление данных для %1$s…</string>
++    <string name="progress_app_count">Обработано объектов: %1$d из %2$d</string>
++    <string name="backup_complete">Резервное копирование завершено</string>
++    <string name="restore_complete">Восстановление завершено. Приложение можно снова открыть.</string>
++    <string name="backup_cancelled">Копирование отменено</string>
++    <string name="restore_cancelled">Восстановление отменено</string>
++    <string name="operation_cancelled">Операция отменена</string>
++    <string name="operation_failed">Не удалось выполнить операцию. Повторите попытку.</string>
++    <string name="operation_partial">Завершено с ошибками: %1$s</string>
++    <string name="operation_error">Не удалось выполнить операцию: %1$s</string>
++    <string name="cancel_failed">Не удалось отменить. Повторите попытку.</string>
++    <string name="verify_valid">Копия проверена и готова к восстановлению</string>
++    <string name="verify_failed">Ошибка проверки копии: %1$s</string>
++    <string name="delete_complete">Копия удалена</string>
++    <string name="delete_failed">Не удалось удалить эту копию. Повторите попытку.</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/PackageInstaller/res/values-ru/strings_expressive.xml b/packages/PackageInstaller/res/values-ru/strings_expressive.xml
+new file mode 100644
+index 000000000..abfc5ef52
+--- /dev/null
++++ b/packages/PackageInstaller/res/values-ru/strings_expressive.xml
+@@ -0,0 +1,21 @@
++<?xml version="1.0" encoding="utf-8"?>
++<resources>
++    <string name="installer_package_id">ID пакета</string>
++    <string name="installer_size">Размер пакета</string>
++    <string name="installer_version">Версия</string>
++    <!-- Installed version followed by the version being installed. -->
++    <string name="installer_version_change" translatable="false">%1$s → %2$s</string>
++    <!-- Accessibility description of the installed and incoming app versions. -->
++    <string name="installer_version_change_description">Версия с %1$s на %2$s</string>
++    <string name="installer_target_sdk">Целевой Android</string>
++    <string name="installer_sdk_value">API %1$d</string>
++    <string name="installer_detail_unavailable">Недоступно</string>
++    <string name="installer_install_hint">Готово к установке</string>
++    <string name="installer_update_hint">Доступна новая версия</string>
++    <string name="installer_staging_hint">Подготовка данных</string>
++    <string name="installer_installing_hint">Секунду…</string>
++    <string name="installer_success_hint">Всё готово</string>
++    <string name="installer_uninstall_hint">Управление приложением</string>
++    <string name="installer_archiving">Архивирование…</string>
++    <string name="installer_delete_apk_after_install">Удалять APK после установки</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/Android.bp b/packages/SystemUI/Android.bp
+index 752097978..0168bf054 100644
+--- a/packages/SystemUI/Android.bp
++++ b/packages/SystemUI/Android.bp
+@@ -595,6 +595,8 @@ android_library {
+         "PlatformComposeCore",
+         "PlatformComposeSceneTransitionLayout",
+         "androidx.compose.runtime_runtime",
++        "androidx.compose.foundation_foundation",
++        "androidx.compose.ui_ui",
+         "androidx.compose.material3_material3",
+         "androidx.compose.material_material-icons-extended",
+         "androidx.activity_activity-compose",
+diff --git a/packages/SystemUI/extrainfowidgets/res/values-ru/strings.xml b/packages/SystemUI/extrainfowidgets/res/values-ru/strings.xml
+new file mode 100644
+index 000000000..0148b203b
+--- /dev/null
++++ b/packages/SystemUI/extrainfowidgets/res/values-ru/strings.xml
+@@ -0,0 +1,23 @@
++<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
++    <string name="extra_info_no_alarm">Нет будильника</string>
++    <string name="extra_info_charged">Заряжено</string>
++    <string name="extra_info_charging">Зарядка</string>
++    <string name="extra_info_not_charging">Не заряжается</string>
++    <string name="extra_info_no_media">Нет медиа</string>
++    <string name="extra_info_no_events">Нет предстоящих событий</string>
++    <string name="extra_info_no_lyrics">Нет текста песни</string>
++    <string name="extra_info_weather_unavailable">Погода недоступна</string>
++    <string name="extra_info_previous">Предыдущий трек</string>
++    <string name="extra_info_next">Следующий трек</string>
++    <string name="extra_info_play_pause">Воспроизвести или пауза</string>
++    <string name="extra_info_bt_no_device">Bluetooth</string>
++    <string name="extra_info_bt_off">Bluetooth выключен</string>
++    <string name="extra_info_bt_not_connected">Не подключено</string>
++    <string name="extra_info_bt_connected">Подключено</string>
++    <string name="extra_info_bt_connected_level">Подключено · <xliff:g id="level" example="80%">%1$s</xliff:g></string>
++    <string name="extra_info_bt_charging_level">Зарядка · <xliff:g id="level" example="80%">%1$s</xliff:g></string>
++    <string name="extra_info_ringer_silent">Без звука</string>
++    <string name="extra_info_ringer_vibrate">Вибрация</string>
++    <string name="extra_info_ringer_normal">Звонок</string>
++    <string name="extra_info_ringer_dnd">Не беспокоить</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/lockscreenwidgets/res/values-ru/strings.xml b/packages/SystemUI/lockscreenwidgets/res/values-ru/strings.xml
+new file mode 100644
+index 000000000..5733195f7
+--- /dev/null
++++ b/packages/SystemUI/lockscreenwidgets/res/values-ru/strings.xml
+@@ -0,0 +1,25 @@
++<resources>
++    <string name="app_widgets_title">Виджеты приложений</string>
++    <string name="app_widgets_summary">Добавляйте виджеты приложений под часы и встроенные виджеты.</string>
++    <string name="app_widgets_add">Добавить виджет</string>
++    <string name="app_widgets_edit">Изменить виджеты</string>
++    <string name="app_widgets_done">Готово</string>
++    <string name="app_widgets_remove">Удалить</string>
++    <string name="app_widgets_remove_widget">Удалить виджет</string>
++    <string name="app_widgets_close">Закрыть</string>
++    <string name="app_widgets_dimensions">%1$d × %2$d</string>
++    <string name="app_widgets_configure">Настроить</string>
++    <string name="app_widgets_selected">Добавленные виджеты</string>
++    <string name="app_widgets_size">Размер</string>
++    <string name="app_widgets_position">Положение</string>
++    <string name="app_widgets_position_value">Столбец %1$d, строка %2$d</string>
++    <string name="app_widgets_empty">Виджеты приложений не добавлены</string>
++    <string name="app_widgets_select">Выберите виджет, чтобы изменить его размер, переместить или удалить.</string>
++    <string name="app_widgets_unavailable">Виджет недоступен</string>
++    <string name="app_widgets_failed">Не удалось обновить виджет. Повторите попытку.</string>
++    <string name="app_widgets_host_unavailable">Не удалось подключиться к виджетам приложений на экране блокировки.</string>
++    <string name="app_widgets_retry">Повторить</string>
++    <string name="app_widgets_no_space">Для этого виджета нет места. Сначала измените размер или удалите другой виджет.</string>
++    <string name="app_widgets_no_providers">Совместимые виджеты не установлены</string>
++    <string name="app_widgets_provider_size">%1$s · %2$d × %3$d</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/ax_qs_strings.xml b/packages/SystemUI/res/values-ru/ax_qs_strings.xml
+new file mode 100644
+index 000000000..ad9091534
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/ax_qs_strings.xml
+@@ -0,0 +1,217 @@
++<?xml version="1.0" encoding="utf-8"?>
++<resources>
++    <string name="ax_qs_dnd_short_label">БН</string>
++    <string name="ax_qs_panel_settings">Настройки панели</string>
++    <string name="ax_qs_back_to_editor">Назад к редактору плиток</string>
++    <string name="ax_qs_settings_appearance">Внешний вид</string>
++    <string name="ax_qs_settings_compact_style">Компактные заголовок и нижняя панель</string>
++    <string name="ax_qs_settings_compact_style_summary">Использовать уменьшенный заголовок с часами и датой, а внизу разместить активные приложения, настройки, редактирование, смену пользователя и питание. Доступно при выключенном раздельном QS.</string>
++    <string name="ax_qs_settings_behavior">Поведение панели</string>
++    <string name="lunaris_qs_animation_style">Анимация панели</string>
++    <string name="lunaris_qs_animation_default">По умолчанию</string>
++    <string name="lunaris_qs_animation_miui">MIUI (раскрытие из угла)</string>
++    <string name="lunaris_qs_animation_reveal">Появление (проявление построчно)</string>
++    <string name="lunaris_qs_shared_layout">Общий макет QS</string>
++    <string name="lunaris_qs_shared_layout_summary">В портретной ориентации верхние плитки остаются на месте, а остальные раскрываются. При выключенных раздельных панелях используется полный макет QS.</string>
++    <string name="lunaris_qs_shared_qqs_rows">Строк в свёрнутом QS</string>
++    <string name="lunaris_qs_independent_landscape_layout">Независимый ландшафтный макет</string>
++    <string name="lunaris_qs_independent_landscape_layout_summary">Настраивать альбомную ориентацию отдельно от портретной во всех стилях, включая раздельный QS. Когда выключено, используется полный макет QS.</string>
++    <string name="lunaris_qs_shared_editor_hint">Настройте один раз для обоих видов. Верхние строки (%1$d) остаются видимыми в свёрнутом виде; высокие виджеты не разбиваются.</string>
++    <string name="ax_qs_settings_weather">Показывать погоду</string>
++    <string name="ax_qs_settings_weather_summary">Отображать настроенного поставщика погоды в заголовке QS</string>
++    <string name="ax_qs_settings_split">Раздельные быстрые настройки</string>
++    <string name="ax_qs_settings_split_summary">Открывать быстрые настройки и уведомления отдельно</string>
++    <string name="lunaris_qs_panel_swipe">Свайп между панелями</string>
++    <string name="lunaris_qs_panel_swipe_summary">Свайп влево — быстрые настройки, вправо — уведомления. Свайпы по плиткам и ползункам сохраняют собственные жесты.</string>
++    <string name="ax_qs_settings_notification_media">Медиаплеер в уведомлениях</string>
++    <string name="ax_qs_settings_notification_media_summary">Показывать медиаплеер в панели уведомлений при включённых раздельных быстрых настройках</string>
++    <string name="ax_qs_settings_left">Быстрые настройки слева</string>
++    <string name="ax_qs_settings_left_summary">Проведите от левого края, чтобы открыть быстрые настройки при включённых раздельных панелях</string>
++    <string name="ax_qs_settings_tile_shape">Форма плиток</string>
++    <string name="ax_qs_settings_dual_target_tile_style">Двойной стиль плиток</string>
++    <string name="ax_qs_settings_dual_target_tile_style_summary">Распространять цвет активной плитки на значок и подпись</string>
++    <string name="ax_qs_settings_tile_stroke_style">Обводка плиток</string>
++    <string name="ax_qs_settings_tile_stroke_style_summary">Показывать фоновый кант вокруг активных плиток. Не касается папок.</string>
++    <string name="ax_qs_settings_tile_stroke_width">Толщина обводки плиток</string>
++    <string name="ax_qs_settings_tile_stroke_width_summary">Ширина фонового канта вокруг активных плиток</string>
++    <string name="ax_qs_settings_slider_stroke_style">Обводка ползунков</string>
++    <string name="ax_qs_settings_slider_stroke_style_summary">Показывать фоновый кант вокруг заливки ползунков. Не касается ползунков Expressive.</string>
++    <string name="ax_qs_settings_slider_stroke_width">Толщина обводки ползунков</string>
++    <string name="ax_qs_settings_slider_stroke_width_summary">Ширина фонового канта вокруг заливки ползунков</string>
++    <string name="ax_qs_settings_shape_pill">Капсула</string>
++    <string name="ax_qs_settings_shape_rounded">Скруглённый квадрат</string>
++    <string name="ax_qs_settings_shape_dynamic">Динамическая (капсула при активации)</string>
++    <string name="ax_qs_settings_shape_dynamic_inverted">Обратная динамическая (капсула при отключении)</string>
++    <string name="ax_qs_settings_percentages">Показывать проценты на ползунках</string>
++    <string name="ax_qs_settings_data_usage">Показывать расход трафика</string>
++    <string name="ax_qs_settings_data_usage_summary">Показывать расход за сегодня на плитках Wi-Fi, Мобильные данные и Интернет размером 1×2 и 2×2</string>
++    <string name="ax_qs_settings_show_carrier_label">Показывать название оператора</string>
++    <string name="ax_qs_settings_custom_carrier_label">Своё название оператора</string>
++    <string name="ax_qs_settings_default_carrier_label">Использовать имя сети</string>
++    <string name="ax_qs_settings_custom_carrier_label_hint">Оставьте пустым, чтобы использовать имя сети.</string>
++    <string name="ax_qs_settings_percentages_summary">Отображать значения на ползунках яркости, громкости и фонарика</string>
++    <string name="lunaris_qs_settings_fluid_slider_animation">Плавная анимация ползунков</string>
++    <string name="lunaris_qs_settings_fluid_slider_animation_summary">Анимировать ползунки яркости, громкости и фонарика волнообразным жидким краем</string>
++    <string name="ax_qs_settings_auto_hide_tile_page_indicator">Автоскрытие индикатора страниц</string>
++    <string name="ax_qs_settings_auto_hide_tile_page_indicator_summary">Скрывать точки страниц, пока вы не проведёте между страницами плиток. Скрываются снова через 3 секунды бездействия.</string>
++    <string name="ax_qs_settings_spacing">Отступы</string>
++    <string name="ax_qs_settings_tile_gap">Зазор между плитками</string>
++    <string name="ax_qs_settings_tile_gap_summary">Расстояние между плитками и элементами управления</string>
++    <string name="ax_qs_settings_side_padding">Боковые отступы</string>
++    <string name="ax_qs_settings_side_padding_summary">Расстояние между содержимым панели и краями экрана</string>
++    <string name="ax_qs_settings_top_padding">Верхний интервал</string>
++    <string name="ax_qs_settings_top_padding_summary">Расстояние под часами и значками состояния</string>
++    <string name="ax_qs_settings_header_top_padding">Верхний отступ QS</string>
++    <string name="ax_qs_settings_header_top_padding_summary">Регулировка пространства над часами и значками состояния. Отрицательные значения сдвигают панель вверх, положительные — вниз.</string>
++    <string name="ax_qs_settings_dp">%1$d dp</string>
++    <string name="ax_qs_settings_reset_value">Сбросить %1$s</string>
++    <string name="ax_qs_settings_decrease_value">Уменьшить %1$s</string>
++    <string name="ax_qs_settings_increase_value">Увеличить %1$s</string>
++    <string name="ax_qs_settings_layout">Компоновка панели</string>
++    <string name="ax_qs_settings_layout_top">Верхний QS</string>
++    <string name="ax_qs_settings_layout_full">Полный QS</string>
++    <string name="ax_qs_settings_layout_large">Альбомная</string>
++    <string name="ax_qs_settings_control_columns">Столбцы элементов управления</string>
++    <string name="ax_qs_settings_tile_columns">Столбцы плиток</string>
++    <string name="ax_qs_settings_tile_rows">Строки плиток</string>
++    <string name="ax_qs_settings_automatic">Автоматически (%1$d)</string>
++    <string name="ax_qs_settings_brightness_style">Стиль ползунка яркости</string>
++    <string name="ax_qs_settings_volume_style">Стиль ползунка громкости</string>
++    <string name="ax_qs_settings_flashlight_style">Стиль ползунка фонарика</string>
++    <string name="ax_qs_settings_style_expressive">Expressive</string>
++    <string name="ax_qs_settings_style_classic">Классический</string>
++    <string name="lunaris_qs_settings_bluetooth_tile_style">Стиль плитки Bluetooth 2×2</string>
++    <string name="lunaris_qs_settings_style_centered_artwork">Обложка по центру</string>
++    <string name="lunaris_qs_bluetooth_style_hint">Проведите, чтобы изменить стиль 2×2</string>
++    <string name="ax_qs_settings_media_style">Стиль медиаплеера 2×2</string>
++    <string name="ax_qs_settings_media_wide_style">Стиль медиаплеера 4×2</string>
++    <string name="ax_qs_settings_style_none">Нет</string>
++    <string name="ax_qs_settings_style_artwork">Оформление</string>
++    <string name="ax_qs_settings_style_album_cover">Обложка альбома</string>
++    <string name="ax_qs_settings_style_one_ui">One UI</string>
++    <string name="ax_qs_settings_style_cos">COS</string>
++    <string name="ax_qs_settings_media_motion_art">Живые обложки</string>
++    <string name="ax_qs_settings_media_motion_art_summary">Анимировать поддерживаемые обложки альбомов в плитке быстрых настроек и медиаплеере уведомлений</string>
++    <string name="ax_qs_settings_media_tile_status_glow">Свечение плитки медиа</string>
++    <string name="ax_qs_settings_media_tile_status_glow_summary">Пускать свечение по плитке медиа при открытии быстрых настроек или смене трека</string>
++    <string name="ax_qs_settings_notification_media_status_glow">Свечение медиа в уведомлениях</string>
++    <string name="ax_qs_settings_notification_media_status_glow_summary">Пускать свечение вокруг медиаплеера при открытии шторки уведомлений или смене трека</string>
++    <string name="ax_qs_settings_style_pill_flat">Капсула (плоская заливка)</string>
++    <string name="ax_qs_settings_style_rounded_flat">Скруглённый квадрат (плоская заливка)</string>
++    <string name="ax_qs_settings_tile_labels">Показывать подписи плиток</string>
++    <string name="ax_qs_settings_cos_tile_bg">Фон плиток в стиле COS</string>
++    <string name="ax_qs_settings_icon_only_active_color">Активный цвет только для значка</string>
++    <string name="ax_qs_settings_icon_only_active_color_summary">Применять активный цвет только к фону значка в плитках 2×2 и составных плитках</string>
++    <string name="ax_qs_settings_cos_tile_bg_summary">Использовать альтернативный фон с тонкой градиентной рамкой на активных и неактивных плитках, уведомлениях шторки и кнопках подвала уведомлений</string>
++    <string name="ax_qs_settings_gradient">Градиент активных элементов</string>
++    <string name="ax_qs_settings_gradient_enabled">Включить градиент</string>
++    <string name="ax_qs_settings_gradient_enabled_summary">Применять градиент к цветам активных плиток и заливке ползунков в модульной панели QS</string>
++    <string name="ax_qs_settings_gradient_scope">Область градиента</string>
++    <string name="ax_qs_settings_gradient_scope_all">Активные плитки и ползунки QS</string>
++    <string name="ax_qs_settings_gradient_scope_sliders">Только ползунки</string>
++    <string name="ax_qs_settings_gradient_mode">Цвета градиента</string>
++    <string name="ax_qs_settings_gradient_mode_auto">Автоматически</string>
++    <string name="ax_qs_settings_gradient_mode_manual">Вручную</string>
++    <string name="ax_qs_settings_gradient_auto_style">Автостиль градиента</string>
++    <string name="ax_qs_settings_gradient_auto_style_light_deep_primary">От светлого основного к тёмному основному</string>
++    <string name="ax_qs_settings_gradient_auto_style_primary_secondary">От основного к дополнительному</string>
++    <string name="ax_qs_settings_gradient_start_color">Начальный цвет градиента</string>
++    <string name="ax_qs_settings_gradient_end_color">Конечный цвет градиента</string>
++    <string name="ax_qs_settings_gradient_preview">Предпросмотр градиента</string>
++    <string name="ax_qs_settings_gradient_hex">HEX-цвет</string>
++    <string name="ax_qs_settings_gradient_hex_error">Введите 6 (RRGGBB) или 8 (AARRGGBB) шестнадцатеричных символов</string>
++    <string name="ax_qs_settings_gradient_color_area">Насыщенность и яркость цвета</string>
++    <string name="ax_qs_settings_gradient_hue">Оттенок</string>
++    <string name="ax_qs_settings_gradient_saturation">Насыщенность</string>
++    <string name="ax_qs_settings_gradient_brightness">Яркость</string>
++    <string name="ax_qs_settings_gradient_alpha">Непрозрачность</string>
++    <string name="ax_qs_settings_gradient_rotation">Поворот градиента</string>
++    <string name="ax_qs_settings_gradient_rotation_summary">Направление градиента от 0 до 360 градусов</string>
++    <string name="ax_qs_settings_tile_bg_gradient">Градиент фона плиток</string>
++    <string name="ax_qs_settings_tile_bg_gradient_enabled">Включить градиент фона плиток</string>
++    <string name="ax_qs_settings_tile_bg_gradient_enabled_summary">Применять градиент к плиткам быстрых настроек и кнопкам заголовка</string>
++    <string name="ax_qs_settings_tile_bg_gradient_notifications">Применять градиент к уведомлениям</string>
++    <string name="ax_qs_settings_tile_bg_gradient_notifications_summary">Оформлять фон уведомлений и кнопки подвала в раскрытой шторке</string>
++    <string name="ax_qs_settings_tile_bg_gradient_cos_override_summary">Переопределено, пока включён фон плиток в стиле COS</string>
++    <string name="ax_qs_settings_tile_bg_gradient_auto_style_surface_tone">От светлой поверхности к тёмной</string>
++    <string name="ax_qs_settings_tile_bg_gradient_auto_style_surface_accent">От поверхности к акцентному оттенку</string>
++    <string name="ax_qs_settings_tile_bg_gradient_preview">Предпросмотр фона плиток</string>
++    <string name="ax_qs_settings_rim">Кант плиток</string>
++    <string name="ax_qs_settings_rim_enabled">Включить кант плиток</string>
++    <string name="ax_qs_settings_rim_preview">Предпросмотр канта плиток</string>
++    <string name="ax_qs_settings_rim_notifications">Применять кант к уведомлениям</string>
++    <string name="ax_qs_settings_rim_notifications_summary">Добавлять кант к фону уведомлений и кнопкам подвала в раскрытой шторке</string>
++    <string name="ax_qs_settings_rim_thickness">Толщина края</string>
++    <string name="ax_qs_settings_rim_glow_depth">Глубина свечения</string>
++    <string name="ax_qs_settings_rim_glow_opacity">Непрозрачность свечения</string>
++    <string name="ax_qs_settings_rim_top_opacity">Непрозрачность сверху</string>
++    <string name="ax_qs_settings_rim_bottom_opacity">Непрозрачность снизу</string>
++    <string name="ax_qs_settings_rim_side_opacity">Непрозрачность по бокам</string>
++    <string name="ax_qs_settings_rim_corner_width">Масштаб ширины углов</string>
++    <string name="ax_qs_settings_rim_corner_opacity">Масштаб непрозрачности углов</string>
++    <string name="ax_qs_settings_rim_corner_taper">Степень сужения углов</string>
++    <string name="ax_qs_settings_rim_decimal">%1$.1f</string>
++    <string name="ax_qs_settings_rim_inset">Отступ от края</string>
++    <string name="ax_qs_settings_rim_radius">Радиус скругления</string>
++    <string name="ax_qs_settings_rim_match_surface">Соответствие поверхности</string>
++    <string name="ax_qs_settings_rim_intensity">Интенсивность</string>
++    <string name="ax_qs_settings_rim_spread">Угловой разброс</string>
++    <string name="ax_qs_settings_rim_direction">Направление канта</string>
++    <string name="ax_qs_settings_rim_color_mode">Режим цвета канта</string>
++    <string name="ax_qs_settings_rim_solid">Сплошной цвет</string>
++    <string name="ax_qs_settings_rim_linear">Линейный градиент</string>
++    <string name="ax_qs_settings_rim_sweep">Конический градиент</string>
++    <string name="ax_qs_settings_rim_color">Цвет канта</string>
++    <string name="ax_qs_settings_rim_midpoint">Средняя точка градиента</string>
++    <string name="ax_qs_settings_rim_end_position">Позиция конечного цвета</string>
++    <string name="ax_qs_settings_rim_fractional_dp">%1$.1f dp</string>
++    <string name="ax_qs_settings_rim_percent">%1$d%%</string>
++    <string name="ax_qs_settings_degrees">%1$d°</string>
++    <string name="lunaris_qs_photo_title">Фоторамка</string>
++    <string name="lunaris_qs_photo_choose">Выбрать фото или GIF</string>
++    <string name="lunaris_qs_photo_edit">Изменить фоторамку</string>
++    <string name="lunaris_qs_photo_remove">Удалить фото</string>
++    <string name="lunaris_qs_photo_save">Сохранить</string>
++    <string name="lunaris_qs_photo_unavailable">Фото недоступно. Разблокируйте устройство или выберите другое фото.</string>
++    <string name="lunaris_qs_photo_position_hint">Перетаскивайте предпросмотр или используйте ползунки положения, чтобы выбрать нужный фрагмент. Изменения применятся только к этой панели.</string>
++    <string name="lunaris_qs_photo_error">Не удалось импортировать фото. Выберите изображение до 20 МБ или анимацию до 8 МБ.</string>
++    <string name="lunaris_qs_photo_load_error">Не удалось загрузить настройки фоторамки. Закройте редактор и повторите попытку.</string>
++    <string name="lunaris_qs_photo_save_error">Не удалось сохранить фоторамку. Повторите попытку.</string>
++    <string name="lunaris_qs_photo_picker_error">Средство выбора фото недоступно. Включите выбор файлов или фото и повторите попытку.</string>
++    <string name="lunaris_qs_photo_size_hint">Измените размер в редакторе панели на 1×1, 2×1, 2×2 или 1×2. Используйте кнопку поворота для смены ориентации.</string>
++    <string name="lunaris_qs_photo_size">Размер: %1$d×%2$d</string>
++    <string name="lunaris_qs_photo_zoom">Масштаб</string>
++    <string name="lunaris_qs_photo_horizontal">Положение по горизонтали</string>
++    <string name="lunaris_qs_photo_vertical">Положение по вертикали</string>
++    <string name="lunaris_qs_photo_center">Сбросить положение и масштаб</string>
++    <string name="lunaris_qs_photo_border">Толщина рамки</string>
++    <string name="lunaris_qs_photo_corners">Радиус углов</string>
++    <string name="lunaris_qs_photo_filter">Фильтр</string>
++    <string name="lunaris_qs_photo_original">Оригинал</string>
++    <string name="lunaris_qs_photo_grayscale">Ч/Б</string>
++    <string name="lunaris_qs_photo_sepia">Сепия</string>
++    <string name="lunaris_qs_photo_warm">Тёплый</string>
++    <string name="lunaris_qs_photo_cool">Холодный</string>
++    <string name="lunaris_qs_photo_dim">Приглушённый</string>
++    <string name="ax_qs_settings_step_based_volume">Ступенчатая регулировка громкости</string>
++    <string name="ax_qs_settings_step_based_volume_summary">Выключите для плавного перемещения между уровнями громкости</string>
++    <string name="lunaris_qs_two_row_header">Двухстрочный заголовок</string>
++    <string name="lunaris_qs_two_row_header_summary">Показывать ярлыки над информацией об операторе в QS и крупные часы над ней в уведомлениях.</string>
++    <string name="lunaris_qs_split_pages">Страницы быстрых настроек</string>
++    <string name="lunaris_qs_split_pages_summary">Проводите вертикально или используйте боковые значки в раздельном QS для переключения между главной, медиа, сетью и пользовательской страницами.</string>
++    <string name="lunaris_qs_split_page_indicator_position">Положение индикатора страниц</string>
++    <string name="lunaris_qs_split_page_indicator_left">Слева</string>
++    <string name="lunaris_qs_split_page_indicator_right">Справа</string>
++    <string name="lunaris_qs_page_main">Главная</string>
++    <string name="lunaris_qs_page_media">Медиа</string>
++    <string name="lunaris_qs_page_network">Сеть</string>
++    <string name="lunaris_qs_page_custom">Пользовательская</string>
++    <string name="ax_qs_settings_layout_network">Страница сети</string>
++    <string name="ax_qs_settings_layout_custom">Пользовательская страница</string>
++    <string name="lunaris_qs_media_not_playing">Ничего не играет</string>
++    <string name="lunaris_qs_settings_arc_flashlight">Дуговой фонарик</string>
++    <string name="lunaris_qs_settings_arc_flashlight_summary">Использовать дуговую панель жестов в стиле OnePlus вместо ползунка яркости фонарика</string>
++    <string name="lunaris_arc_flashlight_on">Фонарик: вкл.</string>
++    <string name="lunaris_arc_flashlight_off">Фонарик: выкл.</string>
++    <string name="lunaris_arc_flashlight_hint">Проведите вверх или вниз для регулировки</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/cm_strings.xml b/packages/SystemUI/res/values-ru/cm_strings.xml
+index f4dd955db..3664b6e7d 100644
+--- a/packages/SystemUI/res/values-ru/cm_strings.xml
++++ b/packages/SystemUI/res/values-ru/cm_strings.xml
+@@ -18,65 +18,162 @@
+  */
+ -->
+ <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+-    <string name="clock">Часы</string>
+-    <string name="global_action_restart_more">Перезапуск\u2026</string>
++    <!-- Advanced restart menu -->
++    <!-- Button to indicate more options -->
++    <string name="global_action_restart_more">Перезагрузка\u2026</string>
++    <!-- Button to restart the device, within the Restart Options dialog -->
+     <string name="global_action_restart_system">Система</string>
++    <!-- Button to restart the device into recovery mode, within the Restart Options dialog -->
+     <string name="global_action_restart_recovery">Recovery</string>
+-    <string name="global_action_restart_bootloader">Загрузчик</string>
+-    <string name="global_action_restart_download">Загрузка</string>
++    <!-- Button to restart the device into bootloader mode, within the Restart Options dialog -->
++    <string name="global_action_restart_bootloader">Bootloader</string>
++    <!-- Button to restart the device into download mode, within the Restart Options dialog -->
++    <string name="global_action_restart_download">Download</string>
++    <!-- Button to restart the device into fastboot mode, within the Restart Options dialog -->
+     <string name="global_action_restart_fastboot">Fastbootd</string>
+-    <string name="global_action_restart_progress">Перезапуск\u2026</string>
+-    <string name="global_action_restart_recovery_progress">Перезапуск в Recovery\u2026</string>
+-    <string name="global_action_restart_bootloader_progress">Перезапуск в режим загрузчика\u2026</string>
+-    <string name="global_action_restart_download_progress">Перезапуск в режим загрузки\u2026</string>
+-    <string name="global_action_restart_fastboot_progress">Перезапуск в режим fastbootd\u2026</string>
++
++    <!-- Restart progress dialog. This is shown if the user chooses to restart the device. -->
++    <string name="global_action_restart_progress">Перезагрузка\u2026</string>
++    <!-- Restart to recovery mode progress dialog. This is shown if the user chooses to restart the device. -->
++    <string name="global_action_restart_recovery_progress">Перезагрузка в режим Recovery\u2026</string>
++    <!-- Restart to bootloader mode progress dialog. This is shown if the user chooses to restart the device. -->
++    <string name="global_action_restart_bootloader_progress">Перезагрузка в режим Bootloader\u2026</string>
++    <!-- Restart to download mode progress dialog. This is shown if the user chooses to restart the device. -->
++    <string name="global_action_restart_download_progress">Перезагрузка в режим Download\u2026</string>
++    <!-- Restart to fastboot mode progress dialog. This is shown if the user chooses to restart the device. -->
++    <string name="global_action_restart_fastboot_progress">Перезагрузка в режим Fastbootd\u2026</string>
++
++    <!-- Label for current user in power menu options dialog -->
+     <string name="global_action_current_user">Текущий</string>
+     <string name="global_action_users">Пользователи</string>
+-    <string name="status_bar_icons_title">Значки строки состояния</string>
+-    <string name="drag_or_tap_to_add_tiles">Удерживайте и перетащите или нажмите для добавления плиток</string>
+-    <string name="quick_settings_ambient_display_label">Индикация событий</string>
+-    <string name="accessibility_quick_settings_ambient_display_off">Индикация событий экраном отключена.</string>
+-    <string name="accessibility_quick_settings_ambient_display_on">Индикация событий экраном включена.</string>
++
++    <!-- Name of the clock in status bar [CHAR LIMIT=30] -->
++    <string name="clock">Часы</string>
++
++    <!-- Status bar - icons -->
++    <string name="status_bar_icons_title">Значки в строке состояния</string>
++
++    <!-- Custom QS tiles -->
++    <!-- Ambient display QS tile -->
++    <string name="quick_settings_ambient_display_label">Интерактивный экран</string>
++    <string name="accessibility_quick_settings_ambient_display_off">Интерактивный экран выключен.</string>
++    <string name="accessibility_quick_settings_ambient_display_on">Интерактивный экран включен.</string>
++
++    <!-- AOD QS tile -->
+     <string name="quick_settings_aod_label">AOD</string>
+-    <string name="quick_settings_aod_off_powersave_label">AOD выкл.\nЭкономия заряда батареи</string>
++    <string name="quick_settings_aod_off_powersave_label">AOD выключен\nЭкономия батареи</string>
++
++    <!-- Caffeine QS tile -->
+     <string name="quick_settings_caffeine_label">Кофеин</string>
+-    <string name="accessibility_quick_settings_caffeine_off">Кофеин выкл.</string>
+-    <string name="accessibility_quick_settings_caffeine_on">Кофеин вкл.</string>
++    <string name="accessibility_quick_settings_caffeine_off">Кофеин выключен.</string>
++    <string name="accessibility_quick_settings_caffeine_on">Кофеин включен.</string>
++
++    <!-- Heads up QS tile -->
+     <string name="quick_settings_heads_up_label">Всплывающие уведомления</string>
+-    <string name="accessibility_quick_settings_heads_up_off">Всплывающие уведомления откл.</string>
+-    <string name="accessibility_quick_settings_heads_up_on">Всплывающие уведомления вкл.</string>
+-    <string name="quick_settings_powershare_label">Wireless PowerShare</string>
+-    <string name="quick_settings_powershare_off_powersave_label">Wireless PowerShare выключен\nЭкономия энергии</string>
+-    <string name="quick_settings_powershare_off_low_battery_label">Wireless PowerShare выключен\nНизкий заряд батареи</string>
+-    <string name="quick_settings_powershare_enabled_label">Wireless PowerShare включен</string>
++    <string name="quick_settings_heads_up_less_boring_label">Только важные</string>
++    <string name="accessibility_quick_settings_heads_up_off">Всплывающие уведомления выключены.</string>
++    <string name="accessibility_quick_settings_heads_up_on">Всплывающие уведомления включены.</string>
++    <string name="accessibility_quick_settings_heads_up_less_boring">Включен режим важных всплывающих уведомлений.</string>
++
++    <!-- PowerShare QS tile -->
++    <string name="quick_settings_powershare_label">Беспроводная реверсивная зарядка</string>
++    <string name="quick_settings_powershare_off_powersave_label">Зарядка PowerShare выключена\nЭкономия батареи</string>
++    <string name="quick_settings_powershare_off_low_battery_label">Зарядка PowerShare выключена\nНизкий заряд батареи</string>
++    <string name="quick_settings_powershare_enabled_label">Беспроводная зарядка PowerShare включена</string>
++
++    <!-- Reader mode QS tile -->
+     <string name="quick_settings_reading_mode">Режим чтения</string>
+-    <string name="accessibility_quick_settings_reading_mode_on">Режим чтения вкл.</string>
+-    <string name="accessibility_quick_settings_reading_mode_off">Режим чтения выкл.</string>
++    <string name="accessibility_quick_settings_reading_mode_on">Режим чтения включен.</string>
++    <string name="accessibility_quick_settings_reading_mode_off">Режим чтения выключен.</string>
++    <string name="quick_settings_reading_mode_per_app">Выбранные приложения</string>
++    <string name="quick_settings_reading_mode_all_apps">Все приложения</string>
++    <string name="accessibility_quick_settings_reading_mode_per_app">Режим чтения включен для выбранных приложений</string>
++    <string name="accessibility_quick_settings_reading_mode_all_apps">Режим чтения включен для всех приложений</string>
++
++    <!-- Sync QS tile -->
+     <string name="quick_settings_sync_label">Синхронизация</string>
+-    <string name="accessibility_quick_settings_sync_off">Синхронизация откл.</string>
+-    <string name="accessibility_quick_settings_sync_on">Синхронизация вкл.</string>
++    <string name="accessibility_quick_settings_sync_off">Синхронизация выключена.</string>
++    <string name="accessibility_quick_settings_sync_on">Синхронизация включена.</string>
++
++    <!-- System Profiles QS tile -->
+     <string name="quick_settings_profiles_label">Системные профили</string>
+     <string name="accessibility_quick_settings_profiles_off">Профили выключены.</string>
+     <string name="accessibility_quick_settings_profiles">Профиль: <xliff:g id="profile" example="Default">%s</xliff:g>.</string>
++
++    <!-- USB tethering QS tile -->
+     <string name="quick_settings_usb_tether_label">USB-модем</string>
++
++    <!-- VPN QS tile -->
+     <string name="quick_settings_vpn_label">VPN</string>
+-    <string name="quick_settings_vpn_connect_dialog_title">Подключиться к\u2026</string>
+-    <string name="vpn_credentials_hint">Пожалуйста, введите ваши учетные данные для подключения к <xliff:g id="name">%s</xliff:g></string>
++    <string name="quick_settings_vpn_connect_dialog_title">Подключение к\u2026</string>
++    <string name="vpn_credentials_hint">Введите учетные данные для подключения к <xliff:g id="name">%s</xliff:g></string>
+     <string name="vpn_credentials_username">Имя пользователя</string>
+     <string name="vpn_credentials_password">Пароль</string>
+     <string name="vpn_credentials_dialog_connect">Подключиться</string>
++
++    <!-- QS button to enable adaptive brightness -->
++    <string name="accessibility_adaptive_brightness">Автояркость</string>
++
++    <!-- Name of the firewall status bar icon. -->
+     <string name="status_bar_firewall">Брандмауэр</string>
++    <string name="status_bar_firewall_slot" translatable="false">firewall</string>
++
++    <!-- Channel name for Battery notifications -->
++    <string name="battery_notification_channel_tv">Предупреждение о разряде батареи</string>
++
++    <!-- Label for UI element which allows deleting the screenshot [CHAR LIMIT=30] -->
++    <string name="screenshot_delete_label">Удалить</string>
++    <!-- Content description indicating that tapping the element will allow deleting the screenshot [CHAR LIMIT=NONE] -->
++    <string name="screenshot_delete_description">Удалить скриншот</string>
++
++    <!-- Screen record -->
+     <string name="screenrecord_lowquality_label">Низкое качество</string>
+     <string name="screenrecord_lowquality_summary">Для уменьшения размера файла</string>
+-    <string name="screenrecord_longer_timeout_switch_label">Ограничение на размер файла</string>
++    <string name="screenrecord_longer_timeout_switch_label">Увеличенный лимит размера файла</string>
+     <string name="screenrecord_longer_timeout_switch_summary">Ограничить размер записи до 15 ГБ</string>
+     <string name="screenrecord_skip_time_label">Пропустить таймер</string>
+-    <string name="screenrecord_skip_time_summary">Убрать 3-х секундное ожидание</string>
++    <string name="screenrecord_skip_time_summary">Убрать 3-секундную задержку</string>
+     <string name="screenrecord_hevc_switch_label">Кодирование HEVC</string>
+-    <string name="screenrecord_hevc_switch_summary">Использовать более эффективный кодер HEVC</string>
+-    <string name="battery_notification_channel_tv">Предупреждение батареи</string>
+-    <string name="screenshot_delete_label">Удалить</string>
+-    <string name="screenshot_delete_description">Удалить скриншот</string>
+-    <string name="screen_pinning_description_no_navbar">Приложение останется активным, пока вы не отмените блокировку долгим нажатием кнопки Назад.</string>
+-    <string name="screen_pinning_toast_no_navbar">Чтобы открепить экран, нажмите и удерживайте кнопку Назад</string>
+-</resources>
++    <string name="screenrecord_hevc_switch_summary">Использовать более эффективный кодек HEVC</string>
++    <string name="screenrecord_resolution_label">Разрешение</string>
++    <string name="screenrecord_fps_label">Частота кадров</string>
++    <string name="screenrecord_time_limit_label">Лимит времени</string>
++    <string name="screenrecord_file_size_label">Лимит размера файла</string>
++    <string name="screenrecord_bitrate_label">Качество видео</string>
++    <string name="screenrecord_bitrate_high">Высокое</string>
++    <string name="screenrecord_bitrate_medium">Среднее</string>
++    <string name="screenrecord_bitrate_low">Низкое</string>
++    <string name="screenrecord_resolution_auto">Авто</string>
++    <string name="screenrecord_fps_auto">Авто</string>
++    <string name="screenrecord_fps_value"><xliff:g id="fps">%1$d</xliff:g> FPS</string>
++    <string name="screenrecord_time_unlimited">Без ограничений</string>
++    <string name="screenrecord_time_5min">5 минут</string>
++    <string name="screenrecord_time_10min">10 минут</string>
++    <string name="screenrecord_time_30min">30 минут</string>
++    <string name="screenrecord_time_60min">60 минут</string>
++    <string name="screenrecord_size_unlimited">Без ограничений</string>
++    <string name="screenrecord_size_10mb">10 МБ</string>
++    <string name="screenrecord_size_100mb">100 МБ</string>
++    <string name="screenrecord_size_500mb">500 МБ</string>
++    <string name="screenrecord_size_1gb">1 ГБ</string>
++    <string name="screenrecord_size_15gb">15 ГБ</string>
++
++    <!-- Screen pinning dialog description. (for devices without navbar) -->
++    <string name="screen_pinning_description_no_navbar">Это удерживает приложение на экране до отмены. Нажмите и удерживайте кнопку «Назад», чтобы открепить.</string>
++
++    <!-- Notify use that they are in Lock-to-app (for devices without navbar)-->
++    <string name="screen_pinning_toast_no_navbar">Чтобы открепить этот экран, нажмите и удерживайте кнопку «Назад»</string>
++
++    <!-- Flashlight Strength -->
++    <string name="flashlight_strength_title">Яркость фонарика</string>
++    <string name="flashlight_strength_turn_off">Выключить</string>
++    <string name="flashlight_strength_turn_on">Включить</string>
++
++    <!-- Name of the VoLTE status bar tuner toggle. -->
++    <string name="status_bar_volte_icon_title">VoLTE</string>
++    <!-- Name of the VoNR status bar tuner toggle. -->
++    <string name="status_bar_vonr_icon_title">VoNR</string>
++    <!-- Name of the VoWiFi status bar tuner toggle. -->
++    <string name="status_bar_vowifi_icon_title">VoWiFi</string>
++
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/custom_strings.xml b/packages/SystemUI/res/values-ru/custom_strings.xml
+new file mode 100644
+index 000000000..104f5818e
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/custom_strings.xml
+@@ -0,0 +1,44 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2024-2026 Lunaris AOSP
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++     <string name="accessibility_status_bar_vowifi">Вызовы по Wi-Fi</string>
++	 <!-- Title for the status bar icon style toggle. -->
++    <string name="status_bar_classic_icons_title">Классические значки в строке состояния</string>
++
++    <!-- Summary for the status bar icon style toggle. -->
++    <string name="status_bar_classic_icons_summary">Отображать заполненные значки Wi-Fi, сети и батареи</string>
++
++    <!-- Title for the dialog shown before restarting System UI from a tuner switch. -->
++    <string name="tuner_restart_systemui_dialog_title">Перезапустить SystemUI?</string>
++
++    <!-- Message for the dialog shown before restarting System UI from a tuner switch. -->
++    <string name="tuner_restart_systemui_dialog_message">Чтобы применить это изменение, необходимо перезапустить SystemUI. Хотите продолжить?</string>
++	 <!-- Accessibility text for the click action on the pager dots. This will be used following "Double-tap to..." [CHAR LIMIT=NONE] -->
++    <string name="accessibility_pager_dots_navigate_to_next_page_action">перейти к следующей странице</string>
++	<string name="dynamic_island_screen_record_short">ЗАП</string>
++    <string name="dynamic_island_screen_record_active">Идет запись</string>
++    <string name="dynamic_island_screen_record_countdown">Начало через %1$s с</string>
++    <string name="dynamic_island_alarm_title">Следующий будильник</string>
++    <string name="dynamic_island_flashlight_enabled">Включено</string>
++    <string name="dynamic_island_flashlight_short">ВКЛ</string>
++    <string name="dynamic_island_open_action">Открыть</string>
++    <string name="dynamic_island_open_clock_action">Открыть часы</string>
++    <string name="dynamic_island_stopwatch_title">Секундомер</string>
++    <string name="dynamic_island_alarm_active_title">Будильник</string>
++    <string name="dynamic_island_action_snooze">Отложить</string>
++    <string name="dynamic_island_action_lap">Круг</string>
++    <string name="dynamic_island_action_stop">Стоп</string>
++    <string name="dynamic_island_action_resume">Продолжить</string>
++	<string name="volume_panel_expand_sliders">Развернуть регуляторы громкости</string>
++
++    <string name="now_playing_lyrics">Текст песни</string>
++    <string name="now_playing_hide_lyrics">Скрыть текст песни</string>
++    <string name="now_playing_previous">Предыдущий трек</string>
++    <string name="now_playing_next">Следующий трек</string>
++    <string name="now_playing_pause">Пауза</string>
++    <string name="now_playing_play">Воспроизвести</string>
++    <string name="now_playing_show_volume">Показать громкость</string>
++    <string name="now_playing_hide_volume">Скрыть громкость</string>
++    <string name="keyguard_affordance_swipe_hint">Свайп по ярлыку</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/edge_aurora_strings.xml b/packages/SystemUI/res/values-ru/edge_aurora_strings.xml
+new file mode 100644
+index 000000000..85d1145af
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/edge_aurora_strings.xml
+@@ -0,0 +1,18 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2024-2026 Lunaris AOSP -->
++<resources>
++    <string name="edge_aurora_title">Edge Aurora</string>
++    <string name="edge_aurora_peek_hint">Нажмите, чтобы открыть · Смахните, чтобы очистить</string>
++    <string name="edge_aurora_peek_app">Просмотр уведомлений %1$s</string>
++    <string name="edge_aurora_expand">Развернуть</string>
++    <string name="edge_aurora_reply">Ответить</string>
++    <string name="edge_aurora_reply_hint">Ответить…</string>
++    <string name="edge_aurora_reply_failed">Не удалось отправить. Ответ сохранён; повторите попытку или откройте приложение.</string>
++    <string name="edge_aurora_send">Отправить</string>
++    <string name="edge_aurora_collapse">Свернуть</string>
++    <string name="edge_aurora_clear">Очистить</string>
++    <string name="edge_aurora_open_app">Открыть приложение</string>
++    <string name="edge_aurora_float">Плавающее окно</string>
++    <string name="edge_aurora_unlock">Разблокируйте для чтения</string>
++    <string name="edge_aurora_attachment">Вложение</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/edgego_strings.xml b/packages/SystemUI/res/values-ru/edgego_strings.xml
+new file mode 100644
+index 000000000..66cecf453
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/edgego_strings.xml
+@@ -0,0 +1,269 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++/*
++- SPDX-FileCopyrightText: Lunaris AOSP
++- SPDX-License-Identifier: Apache-2.0
++ */
++-->
++<resources>
++    <string name="edgego_action">Действие</string>
++    <string name="edgego_action_unavailable">Это действие недоступно на текущем экране.</string>
++    <string name="edgego_actions">Действия</string>
++    <string name="edgego_add_drawing">Добавить нарисованный жест</string>
++    <string name="edgego_add_group">Добавить группу</string>
++    <string name="edgego_add_item">Добавить элемент</string>
++    <string name="edgego_add_macro">Добавить макрос</string>
++    <string name="edgego_add_note">Добавить заметку</string>
++    <string name="edgego_add_pause_rule">Добавить правило паузы для приложения</string>
++    <string name="edgego_add_step">Добавить шаг</string>
++    <string name="edgego_app_shortcut">Ярлык приложения</string>
++    <string name="edgego_apply">Применить</string>
++    <string name="edgego_backup_error">Не удалось прочитать или записать резервную копию.</string>
++    <string name="edgego_blackout_hint">Нажмите, чтобы выйти из режима затемнения экрана</string>
++    <string name="edgego_both">Портретная и альбомная</string>
++    <string name="edgego_bottom">Нижний край</string>
++    <string name="edgego_choose_action">Выбрать действие</string>
++    <string name="edgego_choose_app">Выбрать приложение</string>
++    <string name="edgego_clear_history">Очистить историю буфера обмена</string>
++    <string name="edgego_clipboard">Буфер обмена</string>
++    <string name="edgego_close">Закрыть</string>
++    <string name="edgego_color_error">Введите цвет, например #FF6750A4.</string>
++    <string name="edgego_copy">Копировать</string>
++    <string name="edgego_copy_actions">Копировать действия в другую зону</string>
++    <string name="edgego_cursor_double_action">Действие при двойном нажатии на курсор</string>
++    <string name="edgego_cursor_hold_action">Действие при удержании курсора</string>
++    <string name="edgego_cursor_top_action">Действие у верхнего края курсора</string>
++    <string name="edgego_delete">Удалить</string>
++    <string name="edgego_dismiss">Отклонить</string>
++    <string name="edgego_draw_hint">Нарисуйте жест. Нажмите, чтобы закрыть.</string>
++    <string name="edgego_draw_no_match">Подходящий жест не найден</string>
++    <string name="edgego_drawing">Нарисованный жест</string>
++    <string name="edgego_drawings">Нарисованные жесты</string>
++    <string name="edgego_enable_first">Включите жесты EdgeGo перед записью или запуском макроса.</string>
++    <string name="edgego_export">Экспортировать резервную копию</string>
++    <string name="edgego_exported">Резервная копия сохранена.</string>
++    <string name="edgego_faster">Быстрее</string>
++    <string name="edgego_gestures">Действия жестов</string>
++    <string name="edgego_global_size">Общий размер зон краёв</string>
++    <string name="edgego_group_items">Сгруппировать элементы</string>
++    <string name="edgego_haptic_test">Проверить вибрацию</string>
++    <string name="edgego_help">Руководство по жестам</string>
++    <string name="edgego_help_body">Начните движение внутри активной зоны. Проведите внутрь экрана, по диагонали или вдоль края, затем отпустите для выполнения действия. Удерживайте палец после свайпа для действия по удержанию. Более длинный свайп активирует расширенное действие. Вернитесь к исходному краю для отмены. Одиночные нажатия срабатывают с небольшой задержкой, если назначены двойное или тройное нажатия. Нарисованные жесты начинаются внутри зоны и выполняются одним непрерывным росчерком. Нижние ярлыки располагаются над областью системной навигации. Защита GameSpace включена по умолчанию. Ползунки следуют за пальцем; круговое меню поддерживает выбор как скольжением, так и нажатием. Ярлыки на экране блокировки используют стандартную разблокировку системы.</string>
++    <string name="edgego_hold_action">Действие при удержании</string>
++    <string name="edgego_home_edges">Края на паузе на домашнем экране</string>
++    <string name="edgego_icon_pack">Набор значков</string>
++    <string name="edgego_import">Импортировать резервную копию</string>
++    <string name="edgego_imported">Резервная копия импортирована.</string>
++    <string name="edgego_item_count">Элементов: %1$d</string>
++    <string name="edgego_items">Приложения, ярлыки и действия</string>
++    <string name="edgego_landscape">Только альбомная</string>
++    <string name="edgego_landscape_length">Длина в альбомной ориентации</string>
++    <string name="edgego_launch_app">Запустить приложение</string>
++    <string name="edgego_launcher_pins">Закреплённые приложения и ярлыки</string>
++    <string name="edgego_left">Левый край</string>
++    <string name="edgego_length">Длина</string>
++    <string name="edgego_lock_edges">Края на паузе на экране блокировки</string>
++    <string name="edgego_macro">Макрос</string>
++    <string name="edgego_macro_progress">%1$d / %2$d %3$s</string>
++    <string name="edgego_module">Модуль управления</string>
++    <string name="edgego_move_down">Переместить позже</string>
++    <string name="edgego_move_up">Переместить раньше</string>
++    <string name="edgego_name">Название</string>
++    <string name="edgego_next">Далее</string>
++    <string name="edgego_no_media">Нет активного медиа</string>
++    <string name="edgego_no_notifications">Нет уведомлений</string>
++    <string name="edgego_notch_set_one">Приложения у выреза · набор 1</string>
++    <string name="edgego_notch_set_two">Приложения у выреза · набор 2</string>
++    <string name="edgego_notes">Заметки</string>
++    <string name="edgego_notification_hidden">Содержимое уведомления скрыто</string>
++    <string name="edgego_orientation">Ориентация</string>
++    <string name="edgego_pause_edges">Выбрать края на паузе</string>
++    <string name="edgego_pause_resume">Пауза / продолжить</string>
++    <string name="edgego_paused">На паузе</string>
++    <string name="edgego_paused_gamespace">На паузе в GameSpace</string>
++    <string name="edgego_pie_drawer">Элементы списка приложений Pie</string>
++    <string name="edgego_pie_set_one">Круговое меню · набор 1</string>
++    <string name="edgego_pie_set_two">Круговое меню · набор 2</string>
++    <string name="edgego_play_pause">Воспроизведение / пауза</string>
++    <string name="edgego_play">Воспроизвести</string>
++    <string name="edgego_pause">Пауза</string>
++    <string name="edgego_resume">Продолжить</string>
++    <string name="edgego_seek">Перемотка внутри трека</string>
++    <string name="edgego_media_details_hidden">Сведения о медиа скрыты</string>
++    <string name="edgego_recording">Запись</string>
++    <string name="edgego_playing">Воспроизведение</string>
++    <string name="edgego_recording_status">Шагов: %1$d · %2$s</string>
++    <string name="edgego_back_15_short">−15 с</string>
++    <string name="edgego_forward_15_short">+15 с</string>
++    <string name="edgego_notification">Уведомление</string>
++    <string name="edgego_notification_position">%1$d из %2$d</string>
++    <string name="edgego_open">Открыть</string>
++    <string name="edgego_cancel">Отмена</string>
++    <string name="edgego_text_picker_hint">Проведите по видимому тексту, чтобы выделить его, затем отпустите для вызова действий.</string>
++    <string name="edgego_portrait">Только портретная</string>
++    <string name="edgego_position">Положение</string>
++    <string name="edgego_preview_hint">Перетаскивайте внутри области предпросмотра для перемещения зоны</string>
++    <string name="edgego_previous">Назад</string>
++    <string name="edgego_record">Записать нажатия и свайпы</string>
++    <string name="edgego_redraw">Записать заново</string>
++    <string name="edgego_rename">Переименовать</string>
++    <string name="edgego_reply">Ответить</string>
++    <string name="edgego_reset">Сбросить</string>
++    <string name="edgego_reset_positions">Сбросить позиции панелей</string>
++    <string name="edgego_reverse">Обратное направление</string>
++    <string name="edgego_right">Правый край</string>
++    <string name="edgego_run">Запустить макрос</string>
++    <string name="edgego_save">Сохранить</string>
++    <string name="edgego_save_failed">Не удалось сохранить настройку.</string>
++    <string name="edgego_save_preset">Сохранить текущий пресет</string>
++    <string name="edgego_scroll_speed">Скорость прокрутки: %1$d из 7</string>
++    <string name="edgego_search">Поиск</string>
++    <string name="edgego_search_apps">Поиск приложений</string>
++    <string name="edgego_sector_hint">Перетаскивайте точки для настройки секторов вытягивания</string>
++    <string name="edgego_send">Отправить</string>
++    <string name="edgego_set_two">Набор 2</string>
++    <string name="edgego_share">Поделиться</string>
++    <string name="edgego_shortcut">Ярлык</string>
++    <string name="edgego_show_zone">Показывать этот индикатор</string>
++    <string name="edgego_side_items">Действия боковой панели</string>
++    <string name="edgego_slower">Медленнее</string>
++    <string name="edgego_snooze">Отложить</string>
++    <string name="edgego_start">Старт</string>
++    <string name="edgego_step_error">Введите корректные координаты и длительность.</string>
++    <string name="edgego_steps">Шаги макроса</string>
++    <string name="edgego_stop">Стоп</string>
++    <string name="edgego_swipe">Свайп</string>
++    <string name="edgego_swipe_hint">Нач. X, нач. Y, кон. X, кон. Y, длительность в мс</string>
++    <string name="edgego_system_icons">Системные значки</string>
++    <string name="edgego_tap">Нажатие</string>
++    <string name="edgego_tap_hint">X в процентах, Y в процентах, длительность в мс</string>
++    <string name="edgego_target_app">Целевое приложение</string>
++    <string name="edgego_text_tools">Инструменты текста</string>
++    <string name="edgego_thickness">Толщина</string>
++    <string name="edgego_timer">Таймер EdgeGo</string>
++    <string name="edgego_timer_finished">Таймер завершён</string>
++    <string name="edgego_timer_minutes">Минуты</string>
++    <string name="edgego_title">Жесты EdgeGo</string>
++    <string name="edgego_tools_items">Действия быстрых инструментов</string>
++    <string name="edgego_tools_order">Порядок разделов быстрых инструментов</string>
++    <string name="edgego_top">Верхний край</string>
++    <string name="edgego_training_collision">Эта фигура слишком похожа на уже существующий жест.</string>
++    <string name="edgego_training_fingers">Используйте то же количество пальцев, что и в первом образце.</string>
++    <string name="edgego_training_hint">Нарисуйте одну и ту же фигуру три раза. Используйте от одного до трёх пальцев на панели рисования или один палец для жеста от края.</string>
++    <string name="edgego_training_inconsistent">Этот образец отличается от предыдущего. Попробуйте нарисовать ту же фигуру ещё раз.</string>
++    <string name="edgego_training_progress">Сохранено образцов: %1$d из 3</string>
++    <string name="edgego_training_too_simple">Нарисуйте фигуру побольше с изгибом. Для двух или трёх пальцев можно использовать прямые линии.</string>
++    <string name="edgego_translate">Перевести</string>
++    <string name="edgego_update">Обновить текущими настройками</string>
++    <string name="edgego_wait">Ожидание</string>
++    <string name="edgego_wait_hint">Задержка в миллисекундах</string>
++    <string name="edgego_zone_enabled">Включить эту зону</string>
++    <string name="edgego_zone_off">Отключено</string>
++    <string name="edgego_zone_on">Включено</string>
++    <string name="edgego_zone_vibrate">Вибрация для этой зоны</string>
++    <string-array name="edgego_action_labels">
++        <item>Нет</item>
++        <item>Назад</item>
++        <item>Домой</item>
++        <item>Недавние приложения</item>
++        <item>Предыдущее приложение</item>
++        <item>Уведомления</item>
++        <item>Быстрые настройки</item>
++        <item>Закрыть шторку уведомлений</item>
++        <item>Меню питания</item>
++        <item>Заблокировать экран</item>
++        <item>Снимок экрана</item>
++        <item>Частичный снимок экрана</item>
++        <item>Режим управления одной рукой</item>
++        <item>Голосовой помощник</item>
++        <item>Фонарик</item>
++        <item>Wi-Fi</item>
++        <item>Bluetooth</item>
++        <item>Мобильные данные</item>
++        <item>Местоположение</item>
++        <item>Автоповорот</item>
++        <item>Не беспокоить</item>
++        <item>Панель Интернета</item>
++        <item>Настройки NFC</item>
++        <item>Спец. возможности</item>
++        <item>О текущем приложении</item>
++        <item>Панель громкости</item>
++        <item>Увеличить громкость медиа</item>
++        <item>Уменьшить громкость медиа</item>
++        <item>Увеличить громкость звонка</item>
++        <item>Уменьшить громкость звонка</item>
++        <item>Увеличить громкость уведомлений</item>
++        <item>Уменьшить громкость уведомлений</item>
++        <item>Отключить / включить звук</item>
++        <item>Отключить / включить звук медиа</item>
++        <item>Отключить / включить звук звонка</item>
++        <item>Отключить / включить звук уведомлений</item>
++        <item>Отключить / включить все звуки</item>
++        <item>Ползунок громкости</item>
++        <item>Увеличить яркость</item>
++        <item>Уменьшить яркость</item>
++        <item>Ползунок яркости</item>
++        <item>Автояркость</item>
++        <item>Изменить тайм-аут экрана</item>
++        <item>Экстра-затемнение</item>
++        <item>Затемнение экрана</item>
++        <item>Воспроизведение / пауза</item>
++        <item>Следующий трек</item>
++        <item>Предыдущий трек</item>
++        <item>Остановить медиа</item>
++        <item>Перемотка медиа</item>
++        <item>Медиаконтроллер</item>
++        <item>Медиа у выреза</item>
++        <item>Поиск песни</item>
++        <item>Меню приложений</item>
++        <item>Круговое меню</item>
++        <item>Быстрые инструменты</item>
++        <item>Боковая панель</item>
++        <item>Приложения у выреза</item>
++        <item>Карусель уведомлений</item>
++        <item>Выбор пресета</item>
++        <item>Сенсорная панель</item>
++        <item>Удалённый курсор</item>
++        <item>Панель рисования</item>
++        <item>Прокрутка страницы</item>
++        <item>Прокрутить вверх</item>
++        <item>Прокрутить вниз</item>
++        <item>Копировать выделенный текст</item>
++        <item>Вставить из буфера обмена</item>
++        <item>Выделить текст в поле</item>
++        <item>Выбор текста</item>
++        <item>Нажатие сквозь панель</item>
++        <item>Таймер у выреза</item>
++        <item>Камера</item>
++        <item>Энергосбережение</item>
++        <item>Запись экрана</item>
++        <item>Разделение экрана</item>
++        <item>Закрыть панель</item>
++        <item>Приостановить EdgeGo</item>
++    </string-array>
++    <string name="edgego_app_drawer">Меню приложений</string>
++    <string name="edgego_brightness">Яркость</string>
++    <string name="edgego_clear_all">Очистить всё</string>
++    <string name="edgego_copy_set_one">Копировать набор 1</string>
++    <string name="edgego_draw_hold_hint">Удерживайте палец в конце этого рисунка, чтобы выполнить действие.</string>
++    <string name="edgego_drawing_details">Пальцев: %1$d · %2$s</string>
++    <string name="edgego_drawing_hold_off">Выполнять при отпускании</string>
++    <string name="edgego_drawing_hold_on">Требовать удержание после рисования</string>
++    <string name="edgego_edit">Изменить</string>
++    <string name="edgego_expand">Показать больше или меньше</string>
++    <string name="edgego_filter_all">Все приложения</string>
++    <string name="edgego_forward_15">Вперёд на 15 секунд</string>
++    <string name="edgego_minutes_value">%1$d мин</string>
++    <string name="edgego_move_ring">Переместить на кольцо</string>
++    <string name="edgego_no_apps">Нет приложений, соответствующих запросу.</string>
++    <string name="edgego_no_items">Элементов пока нет. Добавьте их в настройках жестов EdgeGo.</string>
++    <string name="edgego_no_presets">Пресетов пока нет. Сохраните пресет в настройках жестов EdgeGo.</string>
++    <string name="edgego_recent_apps">Недавние приложения</string>
++    <string name="edgego_rewind_15">Назад на 15 секунд</string>
++    <string name="edgego_ring_one">Кольцо 1</string>
++    <string name="edgego_ring_three">Кольцо 3</string>
++    <string name="edgego_ring_two">Кольцо 2</string>
++    <string name="edgego_scroll_drag_hint">Потяните здесь для прокрутки</string>
++    <string name="edgego_scroll_up">Прокрутить вверх</string>
++    <string name="edgego_volume">Громкость</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/kg_widgets_strings.xml b/packages/SystemUI/res/values-ru/kg_widgets_strings.xml
+new file mode 100644
+index 000000000..aed9c01bb
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/kg_widgets_strings.xml
+@@ -0,0 +1,17 @@
++<resources>    
++    <string name="camera">Камера</string>
++    <string name="clock_timer">Часы / Таймер</string>
++    <string name="calculator">Калькулятор</string>
++    <string name="gallery">Галерея</string>
++    <string name="no_default_app_found">Приложение по умолчанию (%1$s) не найдено</string>
++    <string name="weather_data_unavailable">Нет данных</string>
++    <string name="omnijaws_weather">OmniJaws</string>
++    <string name="quick_settings_data_label">Мобильный интернет</string>
++    <string name="quick_settings_ringer_label">Режим звонка</string>
++    <string name="torch_active">Фонарик включен</string>
++    <string name="google_wallet">Google Кошелек</string>
++
++    <string name="lockscreen_notification_stack_expand">Развернуть уведомления</string>
++    <string name="lockscreen_notification_stack_collapse">Свернуть уведомления</string>
++    <string name="lockscreen_notification_stack_show_less">Свернуть</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/lunaris_bar_strings.xml b/packages/SystemUI/res/values-ru/lunaris_bar_strings.xml
+new file mode 100644
+index 000000000..aa85f0c3b
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/lunaris_bar_strings.xml
+@@ -0,0 +1,60 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2024-2026 Lunaris AOSP -->
++<resources>
++    <string name="lunaris_bar_auto_brightness">Автояркость</string>
++    <string name="lunaris_bar_barcode_error">Невозможно закодировать это содержимое в выбранном формате.</string>
++    <string name="lunaris_bar_charging">Зарядка</string>
++    <string name="lunaris_bar_minutes_value">%1$d мин</string>
++    <string name="lunaris_bar_no_shortcuts">Добавьте приложения, контакты или действия в настройках LunarisBar.</string>
++    <string name="lunaris_bar_off">Выкл.</string>
++    <string name="lunaris_bar_on">Вкл.</string>
++    <string name="lunaris_bar_on_battery">От батареи</string>
++    <string name="lunaris_bar_open">Открыть</string>
++    <string name="lunaris_bar_start_timer">Запустить таймер</string>
++    <string name="lunaris_bar_title">LunarisBar</string>
++    <string name="lunaris_bar_widget_unavailable">Этот виджет недоступен. Добавьте его снова в настройках LunarisBar.</string>
++    <string name="lunaris_bar_screen_sharing">Демонстрация экрана</string>
++    <string name="lunaris_bar_privacy">Камера и микрофон</string>
++    <string name="lunaris_bar_privacy_settings">Настройки конфиденциальности</string>
++    <string name="lunaris_bar_battery_settings">Настройки батареи</string>
++    <string name="lunaris_bar_settings">Настройки</string>
++    <string name="lunaris_bar_answer">Ответить</string>
++    <string name="lunaris_bar_end_call">Завершить</string>
++    <string name="lunaris_bar_reply">Ответить</string>
++    <string name="lunaris_bar_send_reply">Отправить</string>
++    <plurals name="lunaris_bar_notification_count_a11y">
++        <item quantity="one">%1$d уведомление</item>
++        <item quantity="few">%1$d уведомления</item>
++        <item quantity="many">%1$d уведомлений</item>
++        <item quantity="other">%1$d уведомления</item>
++    </plurals>
++    <string name="lunaris_bar_swipe_dismiss">Смахните, чтобы закрыть</string>
++    <string name="lunaris_bar_night_colors">Изменить цвета тёмной темы</string>
++    <string name="lunaris_bar_palette_day">Палитра светлой темы</string>
++    <string name="lunaris_bar_palette_night">Палитра тёмной темы</string>
++    <string name="lunaris_bar_media_favorite">Избранное</string>
++    <string name="lunaris_bar_media_output">Вывод звука</string>
++    <string name="lunaris_bar_unmute">Включить звук</string>
++    <string name="lunaris_bar_mute">Выключить звук</string>
++    <string name="lunaris_bar_silent_mode">Без звука</string>
++    <string name="lunaris_bar_vibrate_mode">Вибрация</string>
++    <string name="lunaris_bar_ring_mode">Звук</string>
++    <string name="lunaris_bar_dnd_turn_off">Выключить</string>
++    <string name="lunaris_bar_end_route">Завершить маршрут</string>
++    <string name="lunaris_bar_speaker">Динамик</string>
++    <string name="lunaris_bar_record_call">Запись</string>
++    <string name="lunaris_bar_stop_recording">Остановить запись</string>
++    <string name="lunaris_bar_message">Сообщение</string>
++    <string name="lunaris_bar_live_confirmed">Подтверждено</string>
++    <string name="lunaris_bar_live_preparing">Готовится</string>
++    <string name="lunaris_bar_live_on_the_way">В пути</string>
++    <string name="lunaris_bar_live_delivered">Доставлено</string>
++    <string name="lunaris_bar_live_finding">Поиск водителя</string>
++    <string name="lunaris_bar_live_picking_up">Водитель в пути</string>
++    <string name="lunaris_bar_live_in_trip">В поездке</string>
++    <string name="lunaris_bar_live_arrived">Водитель на месте</string>
++    <string name="lunaris_bar_live_time">Время</string>
++    <string name="lunaris_bar_live_distance">Расстояние</string>
++    <string name="lunaris_bar_live_arrival">Прибытие</string>
++    <string name="lunaris_bar_live_pin">PIN-код</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/lunaris_liquid_island_strings.xml b/packages/SystemUI/res/values-ru/lunaris_liquid_island_strings.xml
+new file mode 100644
+index 000000000..02868441d
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/lunaris_liquid_island_strings.xml
+@@ -0,0 +1,14 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 Lunaris AOSP
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
++    <string name="liquid_island_contents_hidden">Содержимое скрыто</string>
++    <string name="liquid_island_reply_hint">Сообщение</string>
++    <string name="liquid_island_answer">Ответить</string>
++    <string name="liquid_island_decline">Отклонить</string>
++    <string name="liquid_island_hang_up">Завершить</string>
++    <string name="liquid_island_pane_title">Уведомление от <xliff:g id="app" example="Messages">%1$s</xliff:g></string>
++    <string name="liquid_island_accessibility_expand">Показать уведомление</string>
++    <string name="liquid_island_accessibility_open">Открыть приложение</string>
++    <string name="liquid_island_accessibility_dismiss">Скрыть</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/lunaris_qs_widget_strings.xml b/packages/SystemUI/res/values-ru/lunaris_qs_widget_strings.xml
+new file mode 100644
+index 000000000..399f62a07
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/lunaris_qs_widget_strings.xml
+@@ -0,0 +1,22 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2024-2026 Lunaris AOSP
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <string name="lunaris_qs_widget_title">Виджет приложения</string>
++    <string name="lunaris_qs_widget_choose">Выбрать виджет</string>
++    <string name="lunaris_qs_widget_back">Назад</string>
++    <string name="lunaris_qs_widget_search">Поиск приложений и виджетов</string>
++    <string name="lunaris_qs_widget_performance_warning">Виджеты нагружают быстрые настройки и могут вызывать задержки. Анимации приостанавливаются при перемещении шторки.</string>
++    <string name="lunaris_qs_widget_frame_size">Пространство виджета: %1$d × %2$d dp. Измените размер в редакторе панели. Крупные виджеты уменьшаются автоматически.</string>
++    <string name="lunaris_qs_widget_current">Текущий виджет</string>
++    <string name="lunaris_qs_widget_show_background">Показывать фон плитки</string>
++    <string name="lunaris_qs_widget_show_background_summary">Отключите, чтобы отображать только виджет без фона или рамки плитки.</string>
++    <string name="lunaris_qs_widget_remove">Удалить виджет</string>
++    <string name="lunaris_qs_widget_select_again">Выбрать другую копию</string>
++    <string name="lunaris_qs_widget_unavailable">Виджет недоступен. Выберите другой.</string>
++    <string name="lunaris_qs_widget_error">Не удалось загрузить или настроить виджет. Попробуйте другой.</string>
++    <string name="lunaris_qs_widget_empty">Нет подходящих виджетов</string>
++    <string name="lunaris_qs_widget_preview">Предпросмотр: %1$s</string>
++    <string name="lunaris_qs_widget_no_preview">Предпросмотр недоступен</string>
++    <string name="lunaris_qs_content_size">Размер: %1$d × %2$d</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/lunaris_strings.xml b/packages/SystemUI/res/values-ru/lunaris_strings.xml
+new file mode 100644
+index 000000000..6cf428c6e
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/lunaris_strings.xml
+@@ -0,0 +1,488 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2024-2026 Lunaris AOSP
++     SPDX-License-Identifier: Apache-2.0
++-->
++<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
++
++    <string name="lunaris_qs_brightness_slider">Яркость</string>
++    <string name="lunaris_qs_volume_slider">Громкость</string>
++    <string name="lunaris_qs_brightness_tile">Управление яркостью (2×2)</string>
++    <string name="lunaris_qs_volume_tile">Управление громкостью (2×2)</string>
++    <string name="lunaris_qs_flashlight_slider">Ползунок фонарика</string>
++    <string name="lunaris_qs_flashlight_slider_hint">Нажмите для переключения. Удерживайте и перетаскивайте для регулировки яркости.</string>
++    <string name="lunaris_qs_slider_rotate_horizontal">Сделать ползунок горизонтальным</string>
++    <string name="lunaris_qs_slider_rotate_vertical">Сделать ползунок вертикальным</string>
++    <string name="lunaris_qs_slider_manual_brightness">Переключиться на ручную яркость</string>
++    <string name="lunaris_qs_slider_auto_brightness">Переключиться на автоматическую яркость</string>
++    <string name="lunaris_qs_slider_ringer_mode">Изменить режим звонка</string>
++    <string name="lunaris_qs_ringer_slider_hint">Нажмите для изменения звукового режима. Удерживайте для включения режима «Не беспокоить».</string>
++    <string name="lunaris_qs_ringer_dnd_on">Включить «Не беспокоить»</string>
++    <string name="lunaris_qs_ringer_dnd_off">Выключить «Не беспокоить»</string>
++    <string name="lunaris_qs_media_not_playing">Медиа не воспроизводится</string>
++    <string name="lunaris_qs_media_no_history">Нет истории воспроизведения</string>
++    <string name="lunaris_qs_tile_stack">Стопка плиток</string>
++    <string name="lunaris_qs_stack_edit">Изменить стопку плиток</string>
++    <string name="lunaris_qs_stack_hint">Проведите вверх или вниз для переключения плиток. Перетащите плитку на плитку 2×2 или в стопку для их группировки.</string>
++    <string name="lunaris_qs_stack_page">Плитка %1$d из %2$d</string>
++    <string name="lunaris_qs_stack_previous">Предыдущая плитка</string>
++    <string name="lunaris_qs_stack_next">Следующая плитка</string>
++    <string name="lunaris_qs_stack_unavailable_tile">Недоступная плитка</string>
++    <string name="lunaris_qs_stack_move_up">Переместить %1$s выше</string>
++    <string name="lunaris_qs_stack_move_down">Переместить %1$s ниже</string>
++
++    <string name="empty_shade_all_clear">Всё чисто</string>
++    <string name="empty_shade_breathe">Сделайте вдох</string>
++    <string name="empty_shade_break">Время для небольшой паузы</string>
++    <string name="empty_shade_enjoy_day">Хорошего дня</string>
++    <string name="empty_shade_quiet_moment">Немного тишины</string>
++    <string name="empty_shade_nothing_waiting">Ничего не требует вашего внимания</string>
++    <string name="empty_shade_nice_and_clear">Чисто и аккуратно</string>
++
++    <!-- Statusbar Icons -->
++    <string name="status_bar_nfc">NFC</string>
++    <string name="status_bar_data_saver">Экономия трафика</string>
++    <string name="status_bar_call_strength">Уровень сигнала вызова</string>
++
++    <!-- Notification counter -->
++    <string name="status_bar_notification_info_overflow" translatable="false">\u221E</string>
++
++    <!-- Name of the roaming status bar icon. -->
++    <string name="status_bar_roaming">Индикатор роуминга</string>
++
++    <!-- Data disabled icon -->
++    <string name="data_disabled_icon_title">Значок отключенной передачи данных</string>
++
++    <!-- Disable stacked mobile icons -->
++    <string name="disable_stacked_mobile_icons_title">Отключить объединенный значок данных</string>
++    
++    <string name="status_bar_small_network_type_title">Small network type icon</string>
++
++    <!-- 4G icon instead LTE -->
++    <string name="fourg_icon_title">Значок 4G</string>
++
++    <!-- 5G SA icon -->
++    <string name="status_bar_fiveg_sa_icon_title">Индикатор 5G</string>
++    <string name="status_bar_fiveg_sa_icon_default">По умолчанию (5G SA)</string>
++    <string name="status_bar_fiveg_sa_icon_plus">5G+</string>
++    <string name="status_bar_fiveg_sa_icon_only">5G</string>
++
++    <!-- Weather -->
++    <string name="weather_condition_clouds">Облачно</string>
++    <string name="weather_condition_rain">Дождь</string>
++    <string name="weather_condition_clear">Ясное небо</string>
++    <string name="weather_condition_storm">Шторм</string>
++    <string name="weather_condition_snow">Снег</string>
++    <string name="weather_condition_wind">Ветрено</string>
++    <string name="weather_condition_mist">Туман</string>
++
++    <!-- Indication on the keyguard that is shown when the device is charging with a dash charger. Should match keyguard_plugged_in_dash_charging [CHAR LIMIT=40]-->
++    <string name="keyguard_indication_dash_charging_time"><xliff:g id="percentage">%2$s</xliff:g> • Быстрая зарядка Dash (<xliff:g id="charging_time_left" example="4 hours and 2 minutes">%1$s</xliff:g> до полной)</string>
++    <string name="keyguard_plugged_in_dash_charging"><xliff:g id="percentage">%s</xliff:g> • Быстрая зарядка Dash</string>
++
++    <!-- Indication on the keyguard that is shown when the device is charging with a warp charger. Should match keyguard_plugged_in_warp_charging [CHAR LIMIT=40]-->
++    <string name="keyguard_indication_warp_charging_time"><xliff:g id="percentage">%2$s</xliff:g> • Быстрая зарядка Warp (<xliff:g id="charging_time_left" example="4 hours and 2 minutes">%1$s</xliff:g> до полной)</string>
++    <string name="keyguard_plugged_in_warp_charging"><xliff:g id="percentage">%s</xliff:g> • Быстрая зарядка Warp</string>
++
++    <!-- Indication on the keyguard that is shown when the device is charging with a VOOC charger. Should match keyguard_plugged_in_vooc_charging [CHAR LIMIT=40]-->
++    <string name="keyguard_indication_vooc_charging_time"><xliff:g id="percentage">%2$s</xliff:g> • Быстрая зарядка VOOC (<xliff:g id="charging_time_left" example="4 hours and 2 minutes">%1$s</xliff:g> до полной)</string>
++    <string name="keyguard_plugged_in_vooc_charging"><xliff:g id="percentage">%s</xliff:g> • Быстрая зарядка VOOC</string>
++
++    <!-- Indication on the keyguard that is shown when the device is charging with a turbo power charger. Should match keyguard_plugged_in_turbo_charging [CHAR LIMIT=40]-->
++    <string name="keyguard_indication_turbo_power_time"><xliff:g id="percentage">%2$s</xliff:g> • Быстрая зарядка Turbo (<xliff:g id="charging_time_left" example="4 hours and 2 minutes">%1$s</xliff:g> до полной)</string>
++    <string name="keyguard_plugged_in_turbo_charging"><xliff:g id="percentage">%s</xliff:g> • Быстрая зарядка Turbo</string>
++
++    <!-- Smartspace -->
++    <string name="accessibility_next_alarm">Следующий будильник в %s</string>
++    <string name="accessibility_smartspace_page">Страница %1$d из %2$d</string>
++    <string name="active_mode_content_description">Режим «%1$s» включен</string>
++    <string name="generic_smartspace_concatenated_desc" translatable="false">%1$s, %2$s</string>
++    <string name="music_controls_no_title">Без названия</string>
++    <string name="smartspace_content_desc">На видном месте</string>
++    <string name="smartspace_flight_qr_code">QR-код</string>
++    <string name="smartspace_icu_date_pattern" translatable="false">EEEMMMd</string>
++    <string name="smartspace_role_desc">Просмотр</string>
++
++    <!-- Button to restart SystemUI, within the Restart Options dialog -->
++    <string name="global_action_restart_systemui">SystemUI</string>
++    <string name="power_menu_options">Параметры питания</string>
++    <string name="power_menu_choice_systemui">Перезапустить SystemUI</string>
++    <string name="power_menu_choice_systemui_description">Быстро — перезапускает только интерфейс</string>
++    <string name="power_menu_choice_system">Перезагрузить устройство</string>
++    <string name="power_menu_choice_system_description">Полная перезагрузка</string>
++    <string name="power_menu_choice_recovery">Перезагрузка в Recovery</string>
++    <string name="power_menu_choice_recovery_description">Загружает напрямую в режим восстановления (Recovery)</string>
++    <string name="power_menu_choice_bootloader">Перезагрузка в Bootloader</string>
++    <string name="power_menu_choice_bootloader_description">Загружает в режим загрузчика (Bootloader)</string>
++    <string name="power_menu_choice_fastboot">Перезагрузка в Fastbootd</string>
++    <string name="power_menu_choice_fastboot_description">Загружает в режим fastbootd</string>
++    <string name="power_menu_choice_download">Перезагрузка в режим загрузки</string>
++    <string name="power_menu_choice_download_description">Загружает в режим загрузки (Download)</string>
++    <string name="power_menu_restart_options">Параметры перезагрузки</string>
++    <string name="power_menu_more_actions">Другие действия</string>
++    <string name="power_menu_slide_to_power_off">Сдвиньте для выключения</string>
++    <string name="power_menu_slide_to_recovery">Сдвиньте для входа в Recovery</string>
++    <string name="power_menu_slide_to_bootloader">Сдвиньте для входа в Bootloader</string>
++    <string name="power_menu_slide_to_restart">Сдвиньте для перезагрузки</string>
++    <string name="power_menu_slide_up">Сдвиг вверх: %1$s</string>
++    <string name="power_menu_slide_down">Сдвиг вниз: %1$s</string>
++
++    <!-- On The Go -->
++    <string name="onthego_notif_ticker">Режим On-The-Go активирован</string>
++    <string name="onthego_notif_title">Режим On-The-Go активен</string>
++    <string name="onthego_notif_stop">Остановить</string>
++    <string name="onthego_notif_options">Параметры</string>
++    <string name="onthego_notif_error">Не удалось запустить On-The-Go</string>
++    <string name="onthego_notif_restart">Перезапустить On-The-Go</string>
++    <string name="onthego_notif_camera_changed">Режим камеры изменен</string>
++    <string name="onthego_service_toggle">Автоматически перезапускать службу</string>
++    <string name="onthego_channel_name">Основная</string>
++    <string name="global_action_onthego">On-The-Go</string>
++    <string name="onthego_dialog_title">On-The-Go</string>
++    <string name="onthego_opacity_title">Прозрачность камеры</string>
++    <string name="onthego_opacity_default">50%</string>
++    <string name="onthego_restart_title">Перезапуск при переключении камеры</string>
++    <string name="onthego_restart_summary">Кратковременно перезапускать предпросмотр при смене камеры</string>
++    <string name="onthego_front_camera_title">Фронтальная камера</string>
++    <string name="onthego_front_camera_summary">Использовать фронтальную камеру вместо основной</string>
++
++    <!-- Data usage info in QS footer -->
++    <string name="usage_data">использовано</string>
++    <string name="usage_data_weekly">использовано на этой неделе</string>
++    <string name="usage_data_default_suffix">Мобильный интернет</string>
++    <string name="usage_wifi_default_suffix">Wi-Fi</string>
++
++    <!-- Kill button in notification guts -->
++    <string name="force_stop_dlg_title">Принудительно остановить?</string>
++    <string name="force_stop_dlg_text">При принудительной остановке приложение может работать некорректно.</string>
++
++    <!-- Label for UI element which allows to use lens on screenshot [CHAR LIMIT=30] -->
++    <string name="screenshot_lens_label">Объектив</string>
++
++    <!-- Label for screenshot UI to save -->
++    <string name="screenshot_save_to_storage_label">Сохранить в хранилище</string>
++
++    <!-- Sound QS Tile -->
++    <string name="quick_settings_sound_label">Звук</string>
++    <string name="quick_settings_sound_ring">Звонок</string>
++    <string name="quick_settings_sound_vibrate">Вибрация</string>
++    <string name="quick_settings_sound_silent">Без звука</string>
++
++    <!-- CPUInfo tile -->
++    <string name="quick_settings_cpuinfo_label">Информация о ЦП</string>
++
++    <!-- FPS Info tile -->
++    <string name="quick_settings_fpsinfo_label">Информация о FPS</string>
++
++    <!-- FPS view text placeholder -->
++    <string name="fps_text_placeholder">FPS: <xliff:g id="fps" example="90">%1$d</xliff:g></string>
++
++    <!-- Compass QS Tile -->
++    <string name="quick_settings_compass_label">Компас</string>
++    <string name="quick_settings_compass_value"><xliff:g id="degrees">%1$.0f</xliff:g>\u00b0 <xliff:g id="direction">%2$s</xliff:g></string>
++    <string name="quick_settings_compass_init">Инициализация\u2026</string>
++    <string name="quick_settings_compass_N">С</string>
++    <string name="quick_settings_compass_NE">СВ</string>
++    <string name="quick_settings_compass_E">В</string>
++    <string name="quick_settings_compass_SE">ЮВ</string>
++    <string name="quick_settings_compass_S">Ю</string>
++    <string name="quick_settings_compass_SW">ЮЗ</string>
++    <string name="quick_settings_compass_W">З</string>
++    <string name="quick_settings_compass_NW">СЗ</string>
++
++    <!-- DataSwitch Tile -->
++    <string name="qs_data_switch_label">Переключить сим-карту передачи данных</string>
++
++    <!-- Volume panel QS tile -->
++    <string name="quick_settings_volume_panel_label">Панель громкости</string>
++
++    <!-- Weather Tile -->
++    <string name="omnijaws_service_error">Ошибка загрузки данных о погоде</string>
++    <string name="omnijaws_service_unknown">Нет данных о погоде</string>
++    <string name="omnijaws_label_default">Погода</string>
++
++    <!-- Refresh Rate Tile -->
++    <string name="refresh_rate_tile_label">Частота обновления</string>
++    <string name="refresh_rate_unknown">Неизвестно</string>
++    <string name="auto_mode_label">Авто</string>
++
++    <!-- Screenshot Tile -->
++    <string name="screenshot_long_press">Долгое нажатие — выбранная область</string>
++
++    <!-- Language toggle tile -->
++    <string name="quick_settings_locale_label">Язык</string>
++    <string name="quick_settings_locale_more_locales_toast">Сначала настройте несколько языков</string>
++
++    <!-- AI Assistant affordance [CHAR LIMIT=32] -->
++    <string name="accessibility_assistant_button">ИИ-ассистент</string>
++
++    <!-- Preferred network tile -->
++    <string name="qs_preferred_network_label">Предпочтительная сеть</string>
++    <string name="qs_preferred_network_lte">4G / LTE</string>
++    <string name="qs_preferred_network_nr">5G / NR</string>
++    <string name="qs_preferred_network_unsupported">Не поддерживается</string>
++
++    <!-- Text while recognizing face -->
++    <string name="face_unlock_recognizing">Распознавание лица...</string>
++
++    <!-- QuickSettings: InternetDialog: Summary for how many devices are connected to the hotspot [CHAR LIMIT=NONE] -->
++    <plurals name="quick_settings_internet_hotspot_summary_num_devices">
++        <item quantity="one">Подключено %d устройство</item>
++        <item quantity="few">Подключено %d устройства</item>
++        <item quantity="many">Подключено %d устройств</item>
++        <item quantity="other">Подключено %d устройств</item>
++    </plurals>
++
++    <!-- 5G toggle in Internet Dialog -->
++    <string name="enable_fiveg">Включить 5G</string>
++
++    <!-- Label for notification action to delete a screen recording file [CHAR LIMIT=35] -->
++    <string name="screenrecord_delete_label">Удалить</string>
++    <!-- A toast message shown after successfully deleting a screen recording [CHAR LIMIT=NONE] -->
++    <string name="screenrecord_delete_description">Запись экрана удалена</string>
++
++    <!-- Internet -->
++    <string name="status_bar_settings_network_speed">Скорость интернета</string>
++
++    <!-- System Theme Re-evaluation Toast -->
++    <string name="reevaluating_system_theme">Повторная оценка системной темы... Пожалуйста, подождите несколько секунд</string>
++
++    <string name="default_user_name">Lunaris AOSP</string>
++
++    <!-- VPN tethering QS tile -->
++    <string name="vpn_tethering_label">Тэтеринг VPN</string>
++    <string name="vpn_tethering_changed_off">Тэтеринг VPN выключен.</string>
++    <string name="vpn_tethering_changed_on">Тэтеринг VPN включен.</string>
++
++    <!-- Clock Weather -->
++    <string name="clock_ide_weather_data_unavailable">null</string>
++    
++    <!-- AxDynamicBar strings [CHAR LIMIT=NONE] -->
++    <string name="ax_dynamic_bar_timer">Таймер</string>
++    <string name="ax_dynamic_bar_stopwatch">Секундомер</string>
++    <string name="ax_dynamic_bar_alarm">Будильник</string>
++    <string name="ax_dynamic_bar_flashlight">Фонарик</string>
++    <string name="ax_dynamic_bar_hotspot">Точка доступа</string>
++    <string name="ax_dynamic_bar_hotspot_active">Точка доступа активна</string>
++    <string name="ax_dynamic_bar_vpn_active">VPN активен</string>
++    <string name="ax_dynamic_bar_screen_recording">Запись экрана</string>
++    <string name="ax_dynamic_bar_now_playing">Сейчас играет</string>
++    <string name="ax_dynamic_bar_media_output">Вывод аудио</string>
++    <string name="ax_dynamic_bar_sound_mode">Звуковой режим</string>
++    <string name="ax_dynamic_bar_silent">Без звука</string>
++    <string name="ax_dynamic_bar_vibrate">Вибрация</string>
++    <string name="ax_dynamic_bar_ring">Звонок</string>
++    <string name="ax_dynamic_bar_charging">Зарядка</string>
++    <string name="ax_dynamic_bar_wireless">Беспроводная</string>
++    <string name="ax_dynamic_bar_saver">Экономия</string>
++    <string name="ax_dynamic_bar_music">Музыка</string>
++    <string name="ax_dynamic_bar_copied">Скопировано</string>
++    <string name="ax_dynamic_bar_copied_feedback">Скопировано!</string>
++    <string name="ax_dynamic_bar_image_copied">Изображение скопировано</string>
++    <string name="ax_dynamic_bar_copy_image">Копировать изображение</string>
++    <string name="ax_dynamic_bar_clipboard_image_desc">Изображение из буфера обмена</string>
++    <string name="ax_dynamic_bar_image">Изображение</string>
++    <string name="ax_dynamic_bar_url">URL</string>
++    <string name="ax_dynamic_bar_dismiss">Закрыть</string>
++    <string name="ax_dynamic_bar_open">Открыть</string>
++    <string name="ax_dynamic_bar_stop">Остановить</string>
++    <string name="ax_dynamic_bar_stop_recording">Остановить запись</string>
++    <string name="ax_dynamic_bar_reset">Сбросить</string>
++    <string name="ax_dynamic_bar_clear_all">Очистить все</string>
++    <string name="ax_dynamic_bar_show_more">Показать больше</string>
++    <string name="ax_dynamic_bar_show_less">Показать меньше</string>
++    <string name="ax_dynamic_bar_play">Воспроизвести</string>
++    <string name="ax_dynamic_bar_pause">Пауза</string>
++    <string name="ax_dynamic_bar_paused">Приостановлено</string>
++    <string name="ax_dynamic_bar_saved">Сохранено</string>
++    <string name="ax_dynamic_bar_recording">Запись</string>
++    <string name="ax_dynamic_bar_done">Готово</string>
++    <string name="ax_dynamic_bar_ringing">Звонит</string>
++    <string name="ax_dynamic_bar_running">Выполняется</string>
++    <string name="ax_dynamic_bar_on"> ВКЛ.</string>
++    <string name="ax_dynamic_bar_recents">Недавние</string>
++    <string name="ax_dynamic_bar_kill_app">Закрыть приложение</string>
++    <string name="ax_dynamic_bar_unlocked">Разблокировано</string>
++    <string name="ax_dynamic_bar_device_unlocked">Устройство разблокировано</string>
++    <string name="ax_dynamic_bar_progress">Прогресс</string>
++    <string name="ax_dynamic_bar_casting_to">Трансляция на</string>
++    <string name="ax_dynamic_bar_camera_mic">Камера и микрофон</string>
++    <string name="ax_dynamic_bar_camera">Камера</string>
++    <string name="ax_dynamic_bar_microphone">Микрофон</string>
++    <string name="ax_dynamic_bar_camera_mic_short">Камера и микр.</string>
++    <string name="ax_dynamic_bar_hotspot_devices"><xliff:g id="count" example="3">%d</xliff:g> устр.</string>
++    <string name="ax_dynamic_bar_wireless_charging">Беспроводная зарядка</string>
++    <string name="ax_dynamic_bar_until_full">до полной</string>
++    <string name="ax_dynamic_bar_battery_saver">Энергосбережение</string>
++    <string name="ax_dynamic_bar_call">Вызов</string>
++    <string name="ax_dynamic_bar_incoming_call">Входящий вызов</string>
++    <string name="ax_dynamic_bar_connected">Подключено</string>
++    <string name="ax_dynamic_bar_disconnect">Отключить</string>
++    <string name="ax_dynamic_bar_no_devices">Нет устройств</string>
++    <string name="ax_dynamic_bar_one_device_connected">Подключено 1 устройство</string>
++    <string name="ax_dynamic_bar_devices_connected">Подключено устройств: <xliff:g id="count" example="3">%d</xliff:g></string>
++    <string name="ax_dynamic_bar_vpn_connected">VPN подключен</string>
++    <string name="ax_dynamic_bar_secured">Защищено</string>
++    <string name="ax_dynamic_bar_connecting">Подключение\u2026</string>
++    <string name="ax_dynamic_bar_one_device">1 устройство</string>
++    <string name="ax_dynamic_bar_bluetooth_device">Bluetooth-устройство</string>
++    <string name="ax_dynamic_bar_left_earbud">Левый наушник</string>
++    <string name="ax_dynamic_bar_right_earbud">Правый наушник</string>
++    <string name="ax_dynamic_bar_earbuds_case">Кейс</string>
++    <string name="ax_dynamic_bar_apps_count"><xliff:g id="count" example="2">%d</xliff:g> прил.</string>
++    <string name="ax_dynamic_bar_just_now">Только что</string>
++    <string name="ax_dynamic_bar_mins_ago"><xliff:g id="count" example="5">%d</xliff:g>м назад</string>
++    <string name="ax_dynamic_bar_hours_ago"><xliff:g id="count" example="2">%d</xliff:g>ч назад</string>
++    <string name="ax_dynamic_bar_days_ago"><xliff:g id="count" example="3">%d</xliff:g>д назад</string>
++    <string name="ax_dynamic_bar_weeks_ago"><xliff:g id="count" example="1">%d</xliff:g>нед. назад</string>
++    <string name="ax_dynamic_bar_resume">Возобновить</string>
++    <string name="ax_dynamic_bar_clipboard">Буфер обмена</string>
++    <string name="ax_dynamic_bar_previous">Предыдущий</string>
++    <string name="ax_dynamic_bar_next">Следующий</string>
++    <string name="ax_dynamic_bar_shuffle">Перемешать</string>
++    <string name="ax_dynamic_bar_output">Вывод</string>
++    <string name="ax_dynamic_bar_rec_short">Запись</string>
++    <string name="ax_dynamic_bar_cast_short">Трансляция</string>
++    <string name="ax_dynamic_bar_active">Активно</string>
++    <string name="ax_dynamic_bar_biometric">Биометрия</string>
++    <string name="ax_dynamic_bar_trust">Доверие</string>
++    <string name="ax_dynamic_bar_alignment">Выравнивание</string>
++    <string name="ax_dynamic_bar_cam_short">Кам.</string>
++    <string name="ax_dynamic_bar_mic_short">Микр.</string>
++    <string name="ax_dynamic_bar_recent_apps">Недавние приложения</string>
++    <string name="ax_dynamic_bar_count_running">запущено: <xliff:g id="count" example="3">%d</xliff:g></string>
++    <string name="ax_dynamic_bar_sports_vs">против</string>
++    <string name="ax_dynamic_bar_sports_live">ПРЯМОЙ ЭФИР</string>
++    <string name="ax_dynamic_bar_sports_final">Матч окончен</string>
++    <string name="ax_dynamic_bar_sports_halftime">Перерыв</string>
++    <string name="ax_dynamic_bar_sports_upcoming">Предстоящий</string>
++    <string name="ax_dynamic_bar_notification">Уведомление</string>
++    <string name="ax_dynamic_bar_sensitive_content">Конфиденциальное содержимое</string>
++
++    <!-- Screenshot -->
++    <string name="quick_settings_screenshot_label">Снимок экрана</string>
++
++    <!-- Sleep Mode -->
++    <string name="quick_settings_sleep_mode_label">Режим сна</string>
++
++    <!-- Blur QS tile -->
++    <string name="quick_settings_blur_label">Размытие</string>
++    <string name="quick_settings_blur_strength_title">Сила размытия</string>
++    <string name="quick_settings_blur_strength_value"><xliff:g id="percent" example="23">%1$d</xliff:g>%%</string>
++    <string name="quick_settings_blur_reset">Сбросить</string>
++    <string name="quick_settings_blur_turn_on">Включить</string>
++    <string name="quick_settings_blur_turn_off">Выключить</string>
++
++    <!-- Wifi Standard. -->
++    <string name="status_bar_wifi_standard">Стандарт Wi-Fi</string>
++
++    <!-- Essential Notifications -->
++    <string name="essential_notifications_title">Важные</string>
++    <string name="essential_notifications_summary">Важные сообщения и оповещения</string>
++
++    <!-- Smart Pixels -->
++    <string name="quick_settings_smart_pixels_label">Smart Pixels</string>
++    <string name="quick_settings_smart_pixels_on">Вкл.</string>
++    <string name="quick_settings_smart_pixels_off">Выкл.</string>
++    <string name="smart_pixels_percent_label">Процент пикселей</string>
++    <string name="smart_pixels_percent_format"><xliff:g id="percent" example="25">%d</xliff:g>%%</string>
++
++    <!-- Autobrightness tile -->
++    <string name="quick_settings_autobrightness_label">Автояркость</string>
++
++    <!-- USB Mode Picker -->
++    <string name="usb_mode_picker_title">Выберите режим USB</string>
++    <string name="usb_mode_file_transfer">Передача файлов</string>
++    <string name="usb_mode_tethering">USB-модем</string>
++    <string name="usb_mode_midi">MIDI</string>
++    <string name="usb_mode_photo_transfer">Передача фото и видео</string>
++    <string name="usb_mode_webcam">Веб-камера USB</string>
++    <string name="usb_mode_charging_only">Только зарядка</string>
++    <string name="usb_charging_status">Включена зарядка по USB</string>
++
++    <!-- Toast shown when the memory clean quick tile is tapped -->
++    <string name="quick_settings_memory_cleaned_toast">Память очищена</string>
++
++    <!-- Dynamic island -->
++    <string name="dynamic_island_event_open">Открыть</string>
++    <string name="dynamic_island_event_charging">Зарядка</string>
++    <string name="dynamic_island_event_wireless_charging">Беспроводная зарядка</string>
++    <string name="dynamic_island_charging_current">Ток</string>
++    <string name="dynamic_island_charging_power">Мощность</string>
++    <string name="dynamic_island_charging_voltage">Напряжение</string>
++    <string name="dynamic_island_charging_temperature">Температура</string>
++    <string name="dynamic_island_event_battery_saver">Энергосбережение</string>
++    <string name="dynamic_island_event_unlocked">Разблокировано</string>
++    <string name="dynamic_island_event_disconnect">Отключить</string>
++    <string name="dynamic_island_bluetooth_left_earbud">Левый наушник</string>
++    <string name="dynamic_island_bluetooth_right_earbud">Правый наушник</string>
++    <string name="dynamic_island_bluetooth_case">Кейс</string>
++    <string name="dynamic_island_event_hotspot">Точка доступа</string>
++    <string name="dynamic_island_event_connected_devices">Подключенных устройств: %1$d</string>
++    <string name="dynamic_island_event_vpn">VPN</string>
++    <string name="dynamic_island_event_connected">Подключено</string>
++    <string name="dynamic_island_event_connecting">Подключение</string>
++    <string name="dynamic_island_event_sound">Звуковой режим</string>
++    <string name="dynamic_island_event_ring">Звонок</string>
++    <string name="dynamic_island_event_vibrate">Вибрация</string>
++    <string name="dynamic_island_event_silent">Без звука</string>
++    <string name="dynamic_island_event_call">Вызов</string>
++    <string name="dynamic_island_incoming_call">Входящий вызов</string>
++    <string name="dynamic_island_open_call">Открыть вызов</string>
++    <string name="dynamic_island_event_timer">Таймер</string>
++    <string name="dynamic_island_event_recording">Аудиозапись</string>
++    <string name="dynamic_island_event_paused">Приостановлено</string>
++    <string name="dynamic_island_event_saved">Сохранено</string>
++    <string name="dynamic_island_weather_alert">Погодное предупреждение</string>
++    <string name="dynamic_island_weather_notice_source">По данным прогноза, не официальное оповещение</string>
++    <string name="dynamic_island_weather_feels_like">Ощущается как <xliff:g id="temperature" example="36">%1$s</xliff:g></string>
++    <string name="dynamic_island_weather_low">Мин. <xliff:g id="temperature" example="25">%1$s</xliff:g></string>
++    <string name="dynamic_island_weather_high">Макс. <xliff:g id="temperature" example="35">%1$s</xliff:g></string>
++    <string name="dynamic_island_calendar_no_events">Нет предстоящих событий</string>
++    <string name="dynamic_island_steps">Шаги</string>
++    <string name="dynamic_island_steps_count"><xliff:g id="count" example="8,921">%1$s</xliff:g> шагов</string>
++    <string name="dynamic_island_recent_apps">Недавние приложения</string>
++    <string name="dynamic_island_recent_apps_count">Запущено: <xliff:g id="count" example="3">%1$d</xliff:g></string>
++    <string name="dynamic_island_recent_apps_close">Закрыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
++    <string name="lunaris_qs_tile_folder">Папка плиток</string>
++    <string name="lunaris_qs_folder_open">Открыть папку плиток</string>
++    <string name="lunaris_qs_folder_edit">Изменить папку плиток</string>
++    <string name="lunaris_qs_folder_rotate_horizontal">Сделать папку горизонтальной</string>
++    <string name="lunaris_qs_folder_rotate_vertical">Сделать папку вертикальной</string>
++    <string name="lunaris_qs_folder_hint">Выберите до 8 плиток. Большие плитки можно использовать прямо из превью папки.</string>
++    <string name="lunaris_qs_folder_count">%1$d из %2$d плиток</string>
++    <string name="lunaris_qs_folder_limit">Максимум 2 папки на панель</string>
++    <string name="lunaris_qs_folder_empty">Добавьте плитки через редактор быстрых настроек</string>
++    <string name="lunaris_qs_folder_shape_panel">Использовать форму панели</string>
++    <string name="lunaris_qs_folder_resize_hint">Выберите плитку, затем перетащите ее угол для изменения размера. Нажмите на угол, чтобы изменить ширину.</string>
++    <string name="lockscreen_app_shortcut_start">Приложение экрана блокировки 1</string>
++    <string name="lockscreen_app_shortcut_end">Приложение экрана блокировки 2</string>
++    <string name="lockscreen_app_open">Открыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
++    <string name="lockscreen_app_unlock_to_open">Разблокируйте, чтобы открыть <xliff:g id="app_name" example="Calculator">%1$s</xliff:g></string>
++    
++    <!-- File Dock -->
++    <string name="file_dock_title">File Dock</string>
++    <string name="file_dock_handle_description">Открыть File Dock</string>
++    <string name="file_dock_drop_here">Отпустите, чтобы сохранить</string>
++    <string name="file_dock_empty">Перетащите текст, изображения или файлы на край панели, чтобы сохранить их здесь</string>
++    <string name="file_dock_hint">Нажмите для копирования · Удерживайте для перетаскивания в приложение</string>
++    <string name="file_dock_paste">Добавить из буфера обмена</string>
++    <string name="file_dock_clear_all">Очистить всё</string>
++    <string name="file_dock_close">Закрыть</string>
++    <string name="file_dock_remove">Удалить</string>
++    <string name="file_dock_text_item">Текст</string>
++    <string name="file_dock_copied">Скопировано в буфер обмена</string>
++    <string name="file_dock_clipboard_empty">Буфер обмена пуст</string>
++    <plurals name="file_dock_added">
++        <item quantity="one">В File Dock добавлен %d элемент</item>
++        <item quantity="few">В File Dock добавлено %d элемента</item>
++        <item quantity="many">В File Dock добавлено %d элементов</item>
++        <item quantity="other">В File Dock добавлено %d элемента</item>
++    </plurals>
++    <string name="file_dock_add_failed">Не удалось добавить в File Dock</string>
++
++    <!-- Link Cleaner -->
++    <string name="copy_clean">Копировать (очищенную)</string>
++    <string name="link_cleaner_cleaning">Очистка ссылки\u2026</string>
++    <string name="link_cleaner_open_failed">Ошибка при открытии ссылки в браузере</string>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/smartspace_extras.xml b/packages/SystemUI/res/values-ru/smartspace_extras.xml
+new file mode 100644
+index 000000000..676624c29
+--- /dev/null
++++ b/packages/SystemUI/res/values-ru/smartspace_extras.xml
+@@ -0,0 +1,60 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2024-2026 Lunaris AOSP. SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <item name="lockscreen_smartspace_extras" type="id" />
++    <dimen name="smartspace_extras_icon_size">32dp</dimen>
++    <dimen name="smartspace_extras_album_art_size">44dp</dimen>
++    <dimen name="smartspace_extras_album_art_radius">9dp</dimen>
++    <string name="smartspace_extras_weather_forecast">Прогноз погоды</string>
++    <string name="smartspace_extras_bluetooth_device">Устройство Bluetooth</string>
++    <string name="smartspace_extras_bluetooth_connected">Подключено</string>
++    <string name="smartspace_extras_bluetooth_battery">%1$d%%</string>
++    <string name="smartspace_extras_bluetooth_left_battery">Л %1$d%%</string>
++    <string name="smartspace_extras_bluetooth_right_battery">П %1$d%%</string>
++    <string name="smartspace_extras_bluetooth_case_battery">Кейс %1$d%%</string>
++    <string name="smartspace_extras_bluetooth_charging">%1$s (заряжается)</string>
++    <string name="smartspace_extras_morning">Доброе утро</string>
++    <string name="smartspace_extras_afternoon">Добрый день</string>
++    <string name="smartspace_extras_evening">Добрый вечер</string>
++    <string name="smartspace_extras_night">Доброй ночи</string>
++    <string name="smartspace_extras_torch_on">Фонарик включён</string>
++    <string name="smartspace_extras_torch_off_action">Нажмите, чтобы выключить</string>
++    <string name="smartspace_extras_next_alarm">Следующий будильник</string>
++    <string name="smartspace_extras_charging">Зарядка</string>
++    <string name="smartspace_extras_low_battery">Низкий заряд батареи</string>
++    <string name="smartspace_extras_event_now">Сейчас происходит</string>
++    <string name="smartspace_extras_event_untitled">Событие календаря</string>
++
++    <string-array name="smartspace_extras_messages_morning">
++        <item>Новый рассвет — новые возможности.</item>
++        <item>Раннее утро — большие перспективы.</item>
++        <item>Просыпайся и сосредоточься на главном.</item>
++        <item>Время добиваться своих целей.</item>
++        <item>Новый день — новый настрой.</item>
++        <item>Вставай, сияй и оставайся собой.</item>
++    </string-array>
++    <string-array name="smartspace_extras_messages_afternoon">
++        <item>В каждой минуте есть возможности.</item>
++        <item>Создай день, который тебе по душе.</item>
++        <item>Мечтай масштабно, действуй разумно и повторяй.</item>
++        <item>Стремись к цели, не отвлекаясь на шум.</item>
++        <item>Держи темп, но не поддавайся давлению.</item>
++        <item>Оставайся на высоте, друг!</item>
++    </string-array>
++    <string-array name="smartspace_extras_messages_evening">
++        <item>Наслаждайся путешествием, а не только результатом.</item>
++        <item>Оставайся любознательным и благодарным.</item>
++        <item>Даже маленькие моменты могут быть волшебными.</item>
++        <item>Время подвести итоги, перезагрузиться и отдохнуть.</item>
++        <item>В тишине приходит ясность.</item>
++        <item>Будь тем, кто создаёт хорошее настроение.</item>
++    </string-array>
++    <string-array name="smartspace_extras_messages_night">
++        <item>Прогресс важнее совершенства.</item>
++        <item>Находи радость в тишине.</item>
++        <item>Мечтай масштабно.</item>
++        <item>Не теряй надежды.</item>
++        <item>Сохраняй спокойствие и здравый смысл.</item>
++        <item>Наслаждайся жизнью и не переживай по пустякам.</item>
++    </string-array>
++</resources>
+\ No newline at end of file
+diff --git a/packages/SystemUI/res/values-ru/tiles_states_strings.xml b/packages/SystemUI/res/values-ru/tiles_states_strings.xml
+index d20f5e218..d04fe150b 100644
+--- a/packages/SystemUI/res/values-ru/tiles_states_strings.xml
++++ b/packages/SystemUI/res/values-ru/tiles_states_strings.xml
+@@ -1,5 +1,4 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-<!-- 
++<!--
+   ~ Copyright (C) 2021 The Android Open Source Project
+   ~
+   ~ Licensed under the Apache License, Version 2.0 (the "License");
+@@ -13,9 +12,9 @@
+   ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   ~ See the License for the specific language governing permissions and
+   ~ limitations under the License.
+-   -->
++  -->
+ 
+-<!--  This resources set the default subtitle for tiles. This way, each tile can be translated
++<!-- This resources set the default subtitle for tiles. This way, each tile can be translated
+      separately.
+      The indices in the array correspond to the state values in QSTile:
+       * STATE_UNAVAILABLE
+@@ -24,186 +23,359 @@
+      This subtitle is shown when the tile is in that particular state but does not set its own
+      subtitle, so some of these may never appear on screen. They should still be translated as if
+      they could appear.
+- -->
+-
+-<resources xmlns:android="http://schemas.android.com/apk/res/android"
+-    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+-    <!-- no translation found for tile_states_default:0 (4578901299524323311) -->
+-    <!-- no translation found for tile_states_default:1 (7086813178962737808) -->
+-    <!-- no translation found for tile_states_default:2 (9192445505551219506) -->
+-  <string-array name="tile_states_internet">
+-    <item msgid="5499482407653291407">"Функция недоступна"</item>
+-    <item msgid="3048856902433862868">"Откл."</item>
+-    <item msgid="6877982264300789870">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_wifi">
+-    <item msgid="8054147400538405410">"Функция недоступна"</item>
+-    <item msgid="4293012229142257455">"Откл."</item>
+-    <item msgid="6221288736127914861">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_cell">
+-    <item msgid="1235899788959500719">"Функция недоступна"</item>
+-    <item msgid="2074416252859094119">"Откл."</item>
+-    <item msgid="287997784730044767">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_battery">
+-    <item msgid="6311253873330062961">"Функция недоступна"</item>
+-    <item msgid="7838121007534579872">"Откл."</item>
+-    <item msgid="1578872232501319194">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_dnd">
+-    <item msgid="467587075903158357">"Функция недоступна"</item>
+-    <item msgid="5376619709702103243">"Откл."</item>
+-    <item msgid="4875147066469902392">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_modes_dnd">
+-    <item msgid="6509540227356524582">"Недоступно"</item>
+-    <item msgid="8589336868985358191">"Отключено"</item>
+-    <item msgid="726072717827778234">"Включено"</item>
+-  </string-array>
+-  <string-array name="tile_states_flashlight">
+-    <item msgid="3465257127433353857">"Функция недоступна"</item>
+-    <item msgid="5044688398303285224">"Откл."</item>
+-    <item msgid="8527389108867454098">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_rotation">
+-    <item msgid="4578491772376121579">"Функция недоступна"</item>
+-    <item msgid="5776427577477729185">"Откл."</item>
+-    <item msgid="7105052717007227415">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_bt">
+-    <item msgid="5330252067413512277">"Функция недоступна"</item>
+-    <item msgid="5315121904534729843">"Откл."</item>
+-    <item msgid="503679232285959074">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_airplane">
+-    <item msgid="1985366811411407764">"Функция недоступна"</item>
+-    <item msgid="4801037224991420996">"Откл."</item>
+-    <item msgid="1982293347302546665">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_location">
+-    <item msgid="3316542218706374405">"Функция недоступна"</item>
+-    <item msgid="4813655083852587017">"Откл."</item>
+-    <item msgid="6744077414775180687">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_hotspot">
+-    <item msgid="3145597331197351214">"Функция недоступна"</item>
+-    <item msgid="5715725170633593906">"Откл."</item>
+-    <item msgid="2075645297847971154">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_color_correction">
+-    <item msgid="2840507878437297682">"Недоступно"</item>
+-    <item msgid="1909756493418256167">"Отключено"</item>
+-    <item msgid="4531508423703413340">"Включено"</item>
+-  </string-array>
+-  <string-array name="tile_states_inversion">
+-    <item msgid="3638187931191394628">"Функция недоступна"</item>
+-    <item msgid="9103697205127645916">"Откл."</item>
+-    <item msgid="8067744885820618230">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_saver">
+-    <item msgid="39714521631367660">"Функция недоступна"</item>
+-    <item msgid="6983679487661600728">"Откл."</item>
+-    <item msgid="7520663805910678476">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_dark">
+-    <item msgid="2762596907080603047">"Функция недоступна"</item>
+-    <item msgid="400477985171353">"Откл."</item>
+-    <item msgid="630890598801118771">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_work">
+-    <item msgid="389523503690414094">"Функция недоступна"</item>
+-    <item msgid="8045580926543311193">"Откл."</item>
+-    <item msgid="4913460972266982499">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_cast">
+-    <item msgid="6032026038702435350">"Функция недоступна"</item>
+-    <item msgid="1488620600954313499">"Откл."</item>
+-    <item msgid="588467578853244035">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_night">
+-    <item msgid="7857498964264855466">"Функция недоступна"</item>
+-    <item msgid="2744885441164350155">"Откл."</item>
+-    <item msgid="151121227514952197">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_screenrecord">
+-    <item msgid="1085836626613341403">"Функция недоступна"</item>
+-    <item msgid="8259411607272330225">"Откл."</item>
+-    <item msgid="578444932039713369">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_record_issue">
+-    <item msgid="1727196795383575383">"Недоступно"</item>
+-    <item msgid="9061144428113385092">"Отключено"</item>
+-    <item msgid="2984256114867200368">"Включено"</item>
+-  </string-array>
+-  <string-array name="tile_states_reverse">
+-    <item msgid="3574611556622963971">"Функция недоступна"</item>
+-    <item msgid="8707481475312432575">"Откл."</item>
+-    <item msgid="8031106212477483874">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_reduce_brightness">
+-    <item msgid="1839836132729571766">"Функция недоступна"</item>
+-    <item msgid="4572245614982283078">"Откл."</item>
+-    <item msgid="6536448410252185664">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_cameratoggle">
+-    <item msgid="6680671247180519913">"Функция недоступна"</item>
+-    <item msgid="4765607635752003190">"Откл."</item>
+-    <item msgid="1697460731949649844">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_mictoggle">
+-    <item msgid="6895831614067195493">"Функция недоступна"</item>
+-    <item msgid="3296179158646568218">"Откл."</item>
+-    <item msgid="8998632451221157987">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_controls">
+-    <item msgid="8199009425335668294">"Функция недоступна"</item>
+-    <item msgid="4544919905196727508">"Откл."</item>
+-    <item msgid="3422023746567004609">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_wallet">
+-    <item msgid="4177615438710836341">"Функция недоступна"</item>
+-    <item msgid="7571394439974244289">"Откл."</item>
+-    <item msgid="6866424167599381915">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_qr_code_scanner">
+-    <item msgid="7435143266149257618">"Недоступен"</item>
+-    <item msgid="3301403109049256043">"Отключен"</item>
+-    <item msgid="8878684975184010135">"Включен"</item>
+-  </string-array>
+-  <string-array name="tile_states_alarm">
+-    <item msgid="4936533380177298776">"Функция недоступна"</item>
+-    <item msgid="2710157085538036590">"Откл."</item>
+-    <item msgid="7809470840976856149">"Вкл."</item>
+-  </string-array>
+-  <string-array name="tile_states_onehanded">
+-    <item msgid="8189342855739930015">"Недоступен"</item>
+-    <item msgid="146088982397753810">"Отключен"</item>
+-    <item msgid="460891964396502657">"Включен"</item>
+-  </string-array>
+-  <string-array name="tile_states_dream">
+-    <item msgid="6184819793571079513">"Недоступно"</item>
+-    <item msgid="8014986104355098744">"Отключено"</item>
+-    <item msgid="5966994759929723339">"Включено"</item>
+-  </string-array>
+-  <string-array name="tile_states_font_scaling">
+-    <item msgid="3173069902082305985">"Недоступно"</item>
+-    <item msgid="2478289035899842865">"Выключено"</item>
+-    <item msgid="5137565285664080143">"Включено"</item>
+-  </string-array>
+-  <string-array name="tile_states_hearing_devices">
+-    <item msgid="1235334096484287173">"Недоступны"</item>
+-    <item msgid="3079622119444911877">"Отключены"</item>
+-    <item msgid="3028994095749238254">"Включены"</item>
+-  </string-array>
+-  <string-array name="tile_states_notes">
+-    <item msgid="5894333929299989301">"Недоступно"</item>
+-    <item msgid="6419996398343291862">"Отключено"</item>
+-    <item msgid="5908720590832378783">"Включено"</item>
+-  </string-array>
+-  <string-array name="tile_states_desktopeffects">
+-    <item msgid="6253480000354287321">"Недоступно"</item>
+-    <item msgid="6641673879029894995">"Отключено"</item>
+-    <item msgid="5806682401126108403">"Включено"</item>
+-  </string-array>
+-</resources>
++-->
++<resources>
++    <!-- Default names for tiles states: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_default">
++        <item>@string/tile_unavailable</item>
++        <item>@string/switch_bar_off</item>
++        <item>@string/switch_bar_on</item>
++    </string-array>
++
++    <!-- State names for internet tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_internet">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for wifi tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_wifi">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for cell (data) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear.[CHAR LIMIT=32] -->
++    <string-array name="tile_states_cell">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for battery (saver) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_battery">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for dnd (Do not disturb) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_dnd">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for dnd (Do not disturb) mode tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_modes_dnd">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for flashlight tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_flashlight">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for rotation (lock) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_rotation">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for bt (bluetooth) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_bt">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for airplane tile: unavailable, off, on [CHAR LIMIT=32] -->
++    <string-array name="tile_states_airplane">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for location tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_location">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for hotspot tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_hotspot">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for color correction tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_color_correction">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for (color) inversion tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_inversion">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for (data) saver tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_saver">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for dark (mode) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_dark">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for work (mode) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_work">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for cast tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_cast">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for night (light) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_night">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for screenrecord tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_screenrecord">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for record_issue tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_record_issue">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for reverse (charging) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_reverse">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for reduce_brightness tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_reduce_brightness">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for cameratoggle tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear.[CHAR LIMIT=32] -->
++    <string-array name="tile_states_cameratoggle">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for mictoggle tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_mictoggle">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for (home) controls tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_controls">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for (quick access) wallet tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_wallet">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for qr code scanner tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_qr_code_scanner">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for alarm tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_alarm">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for One-handed mode tile: unavailable, off, on [CHAR LIMIT=32] -->
++    <string-array name="tile_states_onehanded">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for dream (screensaver) tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_dream">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for font scaling tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_font_scaling">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for hearing devices tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_hearing_devices">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for notes tile: unavailable, off, on.
++         This subtitle is shown when the tile is in that particular state but does not set its own
++         subtitle, so some of these may never appear on screen. They should still be translated as
++         if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_notes">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++
++    <!-- State names for desktop effects tile: unavailable, off, on.
++     This subtitle is shown when the tile is in that particular state but does not set its own
++     subtitle, so some of these may never appear on screen. They should still be translated as
++     if they could appear. [CHAR LIMIT=32] -->
++    <string-array name="tile_states_desktopeffects">
++        <item>Недоступно</item>
++        <item>Выкл.</item>
++        <item>Вкл.</item>
++    </string-array>
++</resources>
+\ No newline at end of file
