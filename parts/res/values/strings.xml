@@ -115,6 +115,13 @@
 
     <!-- Kamis Stuff -->
     <string name="kamis_stuff_title">Kamis Stuff</string>
+    <string name="xiaomi_parts_title">Xiaomi Parts</string>
+    <string name="xiaomi_parts_summary">Additional device features and performance controls</string>
+    <string name="category_display">Display</string>
+    <string name="category_sound">Sound</string>
+    <string name="category_battery">Battery</string>
+    <string name="category_performance">Performance</string>
+    <string name="parts_credits_footer">Special thanks to KamiKaonashi for developing these features.</string>
     <string name="kamis_stuff_summary">Bricking Time!</string>
 
     <!-- Useless Mode -->
